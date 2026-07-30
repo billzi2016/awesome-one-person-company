@@ -1,6 +1,8 @@
 site_name: Awesome One-Person Company
 site_description: 面向一人公司构建者、独立创始人和个体经营者的双语、规格驱动 Awesome 资源目录。
 site_url: https://billzi2016.github.io/awesome-one-person-company/zh/
+repo_url: https://github.com/billzi2016/awesome-one-person-company
+repo_name: billzi2016/awesome-one-person-company
 site_dir: site/zh
 docs_dir: docs/zh
 markdown_extensions:

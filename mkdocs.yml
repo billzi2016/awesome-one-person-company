@@ -1,6 +1,8 @@
 site_name: Awesome One-Person Company
 site_description: A bilingual, specification-driven Awesome list for one-person company builders, independent founders, and solo operators.
 site_url: https://billzi2016.github.io/awesome-one-person-company/
+repo_url: https://github.com/billzi2016/awesome-one-person-company
+repo_name: billzi2016/awesome-one-person-company
 docs_dir: docs/en
 markdown_extensions:
   - footnotes
