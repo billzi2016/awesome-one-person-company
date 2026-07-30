@@ -17,6 +17,7 @@ nav:
   - 中文:
       - 首页: zh/index.zh.md
       - 快速开始: zh/guides/getting-started.zh.md
+      - 推荐组合: zh/topics/00_recommended_stacks.zh.md
       - 需求验证与市场基础: zh/topics/01_market_and_audience.zh.md
       - AI 编程与规格驱动开发: zh/topics/02_ai_coding_and_sdd.zh.md
       - 全栈 SaaS 起步工具: zh/topics/03_full_stack_saas_starters.zh.md
@@ -38,4 +39,5 @@ nav:
       - 财务、法律与运营: zh/topics/19_finance_legal_and_operations.zh.md
       - 可复用领域引擎、移动端、本地化与 marketplace: zh/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.zh.md
       - 美国 funding 与非稀释资金: zh/topics/21_us_funding_and_non_dilutive_capital.zh.md
-      - 推荐组合: zh/topics/22_recommended_stacks.zh.md
+      - 开源协议与许可证对照: zh/topics/22_open_source_licenses.zh.md
+      - 设计原则与设计模式: zh/topics/23_design_patterns_and_principles.zh.md
