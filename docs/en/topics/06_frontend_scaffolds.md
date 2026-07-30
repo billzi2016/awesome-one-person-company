@@ -1,8 +1,8 @@
-# Frontend Scaffolds
+# 06. Frontend Scaffolds
 
 Frontend scaffolds determine what users see first and how quickly you can later change pages, add forms, build administration, and connect APIs. A one-person company should avoid repeatedly changing frontend stacks: once frameworks, component libraries, forms, tables, charts, and landing-page templates become mixed, AI-generated code becomes harder to review. Choose for long-term maintenance before considering ecosystem size and template count.
 
-## Application Frameworks and Build Foundations
+## 06.1 Application Frameworks and Build Foundations
 
 A framework is not better merely because it is newer. SaaS frontends usually handle login state, forms, tables, routes, SEO, documentation, and admin pages. Prioritize familiarity, deployment, community material, and existing templates. AI can fill in code but cannot absorb the long-term cost of a poor framework choice.
 
@@ -20,7 +20,7 @@ A framework is not better merely because it is newer. SaaS frontends usually han
 
 - [TanStack Start](https://tanstack.com/start/latest): A React full-stack framework built around TanStack Router and related tools. It suits teams wanting control over routing, data loading, and server functions. Its ecosystem is still developing, so expect documentation and template changes.
 
-## UI Components and Design-System Foundations
+## 06.2 UI Components and Design-System Foundations
 
 Component libraries remove repeated work for buttons, dialogs, tables, menus, and form controls. They also shape visual style, accessibility, theming, and customization. Choose one system whose source or documentation you can maintain; do not mix three libraries in one admin application.
 
@@ -46,7 +46,7 @@ Component libraries remove repeated work for buttons, dialogs, tables, menus, an
 
 Commercial UI suites and templates may be compared by capability but are not linked: Tailwind UI, SaaS UI Pro, Tremor Blocks, Untitled UI, and Relume.
 
-## Admin Frontends and Dashboards
+## 06.3 Admin Frontends and Dashboards
 
 An admin is not a dashboard screenshot; it is tables, filters, forms, permissions, imports, exports, error feedback, and edge states. Templates save time but can make a product implement whatever the template happens to contain. Define business objects and workflows first.
 
@@ -66,7 +66,7 @@ An admin is not a dashboard screenshot; it is tables, filters, forms, permission
 
 Commercial admin templates may be compared by capability but are not linked: Metronic, TailAdmin Pro, Flatlogic, and Creative Tim premium templates.
 
-## Forms, Validation, Tables, and Charts
+## 06.4 Forms, Validation, Tables, and Charts
 
 Forms and tables are major sources of frontend complexity in SaaS: registration, settings, billing, filters, bulk actions, imports, and exports all depend on them. Use stable tools for form state, validation schemas, column definitions, and error feedback.
 
@@ -88,7 +88,7 @@ Forms and tables are major sources of frontend complexity in SaaS: registration,
 
 - [Apache ECharts](https://echarts.apache.org/): A broad charting library for dashboards, maps, relation graphs, and complex visualization. Its power requires readable configuration and controlled complexity.
 
-## Landing Pages and Content Templates
+## 06.5 Landing Pages and Content Templates
 
 Landing pages often launch before the admin. Templates provide heroes, features, pricing, FAQ, blogs, and documentation entry points, but differentiation comes from positioning, screenshots, cases, price, and conversion paths rather than recoloring a template.
 
@@ -106,6 +106,6 @@ Landing pages often launch before the admin. Templates provide heroes, features,
 
 Commercial landing-page templates and generators may be compared by capability but are not linked: Framer templates, Webflow templates, Relume, Launch UI Pro, and Cruip paid templates.
 
-## Selection Order
+## 06.6 Selection Order
 
 Choose one main framework, one UI system, then add forms, tables, and charts. Templates can start an admin or landing page, but quickly adapt their structure to your business objects and conversion path. Avoid mixing multiple component, form, and table libraries; consistent frontend conventions make AI-generated code easier to review and maintain.

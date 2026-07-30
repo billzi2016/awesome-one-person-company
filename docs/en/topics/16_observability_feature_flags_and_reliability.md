@@ -1,4 +1,4 @@
-# Observability, Feature Flags, and Reliability
+# 16. Observability, Feature Flags, and Reliability
 
 The greatest fear for a one-person company is that users are already affected while the owner does not know. Observability should answer whether the service is alive, where it slowed down, which release introduced an error, which customers are affected, and whether a problematic feature can be disabled.
 

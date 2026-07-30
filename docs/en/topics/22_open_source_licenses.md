@@ -1,4 +1,4 @@
-# Open-Source Licenses and License Comparison
+# 22. Open-Source Licenses and License Comparison
 
 A license determines whether others can use your code and whether you can put someone else's code into your product. It is not just a line to add casually to a README. For a one-person company, the important questions include commercial use, closed-source distribution, network services, release of modifications, patent grants, trademarks, content copyright, and data sources.
 

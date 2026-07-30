@@ -1,4 +1,4 @@
-# Finance, Legal, and Operations
+# 19. Finance, Legal, and Operations
 
 The biggest operational risks for a one-person company are often not inability to write code, but unmanaged cash flow, contracts, taxes, refunds, invoices, account permissions, backups, and daily processes. This is not legal or tax advice. It gathers common information sources and operating checklists so you can tell when to handle something yourself and when to consult a professional.
 

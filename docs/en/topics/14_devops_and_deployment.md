@@ -1,8 +1,8 @@
-# DevOps and Deployment
+# 14. DevOps and Deployment
 
 Deployment is not merely making code run once. You need a safe Git release path, rollback, environment and secret storage, database backups, logs, disaster recovery, and cost control. A one-person company should choose a deployment path it can understand and recover before pursuing enterprise architecture.
 
-## CI/CD and Release Workflows
+## 14.1 CI/CD and Release Workflows
 
 CI/CD makes builds, tests, checks, and deployment repeatable. Early on, a branch push can run checks and merging to `main` can deploy. Avoid entirely manual releases, but also avoid expensive deployment for every tiny change; separate content and release batches.
 
@@ -20,7 +20,7 @@ CI/CD makes builds, tests, checks, and deployment repeatable. Early on, a branch
 
 CI/CD platforms may be compared by capability but are not linked: CircleCI, Buildkite, Bitbucket Pipelines, Azure Pipelines, Semaphore, and Harness.
 
-## Containers and Images
+## 14.2 Containers and Images
 
 Containers improve consistency but do not create reliability automatically. Review Dockerfiles, image size, base-image updates, health checks, non-root users, environment variables, and persistent directories. A Dockerfile that builds can still contain security and caching problems.
 
@@ -38,7 +38,7 @@ Containers improve consistency but do not create reliability automatically. Revi
 
 Container platforms may be compared by capability but are not linked: Docker Hub, GitHub Container Registry, Amazon ECR, Google Artifact Registry, Azure Container Registry, and Chainguard Images.
 
-## Kubernetes and Managed Clusters
+## 14.3 Kubernetes and Managed Clusters
 
 Kubernetes suits many services, rolling releases, recovery, scheduling, and complex networks, but adds clusters, nodes, ingress, Helm, RBAC, storage, monitoring, and upgrades. Do not adopt it for appearance; use it only when single-host or hosted-PaaS complexity is genuinely exceeded.
 
@@ -62,7 +62,7 @@ Kubernetes suits many services, rolling releases, recovery, scheduling, and comp
 
 Kubernetes platforms may be compared by capability but are not linked: EKS, GKE, AKS, Red Hat OpenShift, Rancher Prime, and DigitalOcean Kubernetes.
 
-## Self-Hosted PaaS and Single-Host Deployment
+## 14.4 Self-Hosted PaaS and Single-Host Deployment
 
 Many one-person companies need only a VPS, Docker Compose, a reverse proxy, automated deployment, and backups. Self-hosted PaaS packages Git deployment, domains, TLS, databases, logs, and rollback; it saves deployment management, not server security responsibility.
 
@@ -80,7 +80,7 @@ Many one-person companies need only a VPS, Docker Compose, a reverse proxy, auto
 
 Hosted runtimes may be compared by capability but are not linked: Vercel, Netlify, Render, Railway, Fly.io, Heroku, and DigitalOcean App Platform.
 
-## Infrastructure as Code and Configuration
+## 14.5 Infrastructure as Code and Configuration
 
 Infrastructure that exists only in a web console is difficult to reproduce and roll back. IaC puts cloud resources, databases, networks, permissions, and deployment configuration in the repository. Use plan, review, and environment isolation because configuration errors scale quickly.
 
@@ -98,7 +98,7 @@ Infrastructure that exists only in a web console is difficult to reproduce and r
 
 Infrastructure and configuration platforms may be compared by capability but are not linked: Terraform Cloud, Spacelift, env0, Pulumi Cloud, Doppler, and 1Password Secrets Automation.
 
-## Entry Points, Proxies, and TLS
+## 14.6 Entry Points, Proxies, and TLS
 
 DNS, CDN, load balancing, reverse proxies, and TLS usually sit before the service. Even a single-host project should define domains, HTTPS, renewal, redirects, upload limits, and timeouts rather than leaving the entry point in manual SSH commands.
 
@@ -116,7 +116,7 @@ DNS, CDN, load balancing, reverse proxies, and TLS usually sit before the servic
 
 Edge and WAF platforms may be compared by capability but are not linked: Cloudflare, Fastly, Akamai, AWS Application Load Balancer, Google Cloud Load Balancing, and Azure Front Door.
 
-## Backups, Run Checks, and Cost
+## 14.7 Backups, Run Checks, and Cost
 
 After deployment, maintenance begins. Know whether the application is alive, databases are backed up, disks are filling, certificates expire, and bills are abnormal. A deployment without monitoring only means nothing has failed yet.
 
@@ -134,6 +134,6 @@ After deployment, maintenance begins. Know whether the application is alive, dat
 
 Monitoring and cost platforms may be compared by capability but are not linked: Datadog, New Relic, Grafana Cloud, Sentry, Better Stack, AWS Cost Explorer, Google Cloud Billing, and Azure Cost Management.
 
-## Selection Order
+## 14.8 Selection Order
 
 Start with a recoverable path: GitHub Actions or GitLab CI for checks, a simple runtime such as Vercel, Render, Fly.io, Coolify, or Dokploy, PostgreSQL as the main database, and Uptime Kuma or Healthchecks for critical paths. Add Compose, Kubernetes, GitOps, and IaC as services grow. Before adopting Kubernetes, Terraform, or complex monitoring, ask whether you can restore the service and database at night.

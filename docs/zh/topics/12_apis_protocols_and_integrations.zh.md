@@ -1,8 +1,8 @@
-# API、协议与集成
+# 12. API、协议与集成
 
 API 是一人公司把产品接到外部世界的方式。公开 API、内部 API、Webhook、OAuth 授权、第三方集成、自动化平台和代理工具调用，本质上都在问同一个问题：谁可以用什么方式调用你的系统，调用失败时怎么恢复，字段变更后谁会受影响。API 一旦被客户或自动化流程依赖，就不能再像内部函数一样随便改。
 
-## API 规格和数据契约
+## 12.1 API 规格和数据契约
 
 先写契约，再写实现，能减少前后端、SDK、文档和 AI 代理之间的误解。规格不是为了显得正式，而是为了让请求、响应、错误、版本和鉴权都能被审查。一个人做项目时，API 规格还能帮你几个月后看懂自己为什么这样设计。
 
@@ -24,7 +24,7 @@ API 是一人公司把产品接到外部世界的方式。公开 API、内部 AP
 
 商业 API 文档和协作平台可作为对照，但不提供商业链接。Stoplight 偏 API 设计、文档和协作；ReadMe 偏开发者文档和 API onboarding；Postman 偏 API 调试、collection 和团队协作；SwaggerHub 偏 OpenAPI 设计和治理；Mintlify 偏开发者文档站体验。
 
-## Webhook 和事件集成
+## 12.2 Webhook 和事件集成
 
 Webhook 是最常见的系统集成方式，也是最容易出错的方式。发送方要签名、重试、记录事件；接收方要验证签名、处理幂等、保存原始事件并能重放。不能只写一个 POST endpoint 就算完成了集成。
 
@@ -42,7 +42,7 @@ Webhook 是最常见的系统集成方式，也是最容易出错的方式。发
 
 商业 webhook 和事件平台可作为对照，但不提供商业链接。Svix 偏 webhook 发送、签名、重试和消费者门户；Hookdeck 偏 webhook 接收、调试和事件网关；ngrok 偏本地开发调试和公网隧道；Pipedream 偏事件触发自动化和集成脚本。
 
-## 认证授权和 API 安全
+## 12.3 认证授权和 API 安全
 
 API 不是登录之后就安全。公开 API 要处理 token、scope、速率限制、撤销、审计和客户隔离；内部 API 也要处理服务间身份和最小权限。AI 代理接入工具时，这些边界更重要，因为代理会以机器速度调用接口。
 
@@ -60,7 +60,7 @@ API 不是登录之后就安全。公开 API 要处理 token、scope、速率限
 
 商业 API 安全和访问控制平台可作为对照，但不提供商业链接。Okta 偏企业身份和 API 登录；Auth0 偏应用身份和 OAuth/OIDC；WorkOS 偏 B2B SSO、SCIM 和企业集成；Aserto 偏云原生授权；Permit.io 偏应用权限和策略管理。
 
-## API Gateway 和管理平台
+## 12.4 API Gateway 和管理平台
 
 当 API 从一个后端变成多个服务，或者需要统一鉴权、限流、日志、路由和开发者入口时，就会用到 API Gateway。早期项目不一定需要 gateway，但公开 API、AI API 或多服务系统很快会需要一个统一入口。gateway 不能修复糟糕的接口设计，只能把流量治理放到入口层。
 
@@ -82,7 +82,7 @@ API 不是登录之后就安全。公开 API 要处理 token、scope、速率限
 
 商业 API 管理平台可作为对照，但不提供商业链接。Apigee 偏大型企业 API 管理和治理；MuleSoft 偏企业集成和 API 生命周期；Kong Konnect 偏托管 Kong 控制面；Tyk Cloud 偏托管 API gateway 管理；Gravitee Cloud 偏托管 APIM 和开发者门户；Azure API Management 偏 Azure 企业 API 管理；AWS API Gateway 偏 AWS serverless 和托管 API 入口。
 
-## 集成、自动化和工作流
+## 12.5 集成、自动化和工作流
 
 一人公司常常需要把支付、CRM、邮件、表单、数据库、GitHub 和内部后台串起来。自动化平台可以少写 glue code，但它们也会把业务流程拆散到外部系统里。能放进仓库的流程尽量放进仓库；必须放平台里的流程，也要有导出、版本控制和错误日志。
 
@@ -100,6 +100,6 @@ API 不是登录之后就安全。公开 API 要处理 token、scope、速率限
 
 商业集成和自动化平台可作为对照，但不提供商业链接。Zapier 偏大量 SaaS 集成和非技术自动化；Make 偏可视化流程和复杂分支；Pipedream 偏开发者脚本和事件触发；Workato 偏企业集成和治理；Tray.io 偏企业自动化和数据流；IFTTT 偏个人和简单消费级自动化。
 
-## 选择顺序
+## 12.6 选择顺序
 
 先把内部 API 写清楚，再决定是否公开。公开 API 至少要有 OpenAPI、认证、速率限制、错误格式、版本策略和 webhook 说明。服务数量少时，不必急着上 API gateway；但当你需要统一鉴权、限流、日志和开发者入口时，Kong、Tyk、Gravitee 或 APISIX 才有价值。集成流程能写在应用里就写在应用里，只有当重复集成很多、跨系统流程明显时，再引入 n8n、Windmill、Temporal 或其他自动化平台。

@@ -1,8 +1,8 @@
-# DevOps 与部署
+# 14. DevOps 与部署
 
 部署不是把代码跑起来一次。真正要解决的是：怎么从 Git 安全发布，失败怎么回滚，环境变量和密钥放哪里，数据库怎么备份，日志怎么看，服务器坏了怎么恢复，账单会不会失控。一人公司要优先选自己能理解和恢复的部署方式，而不是一开始追求企业级架构。
 
-## CI/CD 和发布流程
+## 14.1 CI/CD 和发布流程
 
 CI/CD 的作用是把构建、测试、检查和部署变成可重复流程。早期可以很简单：push 到分支跑检查，合并到 main 后部署。不要把部署完全交给手工命令，因为几周后你很难记得当时做了什么；也不要把每次小改都触发昂贵部署，内容批次和发布批次要分清。
 
@@ -20,7 +20,7 @@ CI/CD 的作用是把构建、测试、检查和部署变成可重复流程。�
 
 商业 CI/CD 平台可作为对照，但不提供商业链接。CircleCI 偏托管 CI 和并行构建；Buildkite 偏自托管 agent 与云控制面；Bitbucket Pipelines 偏 Bitbucket 仓库一体化；Azure Pipelines 偏 Microsoft 和企业环境；Semaphore 偏快速 CI 和缓存；Harness 偏企业级持续交付和治理。
 
-## 容器和镜像
+## 14.2 容器和镜像
 
 容器能让开发、测试和部署更一致，但不等于自动可靠。Dockerfile、镜像大小、基础镜像更新、健康检查、非 root 用户、环境变量和持久化目录都要审查。AI 很容易生成能 build 的 Dockerfile，但里面可能有安全和缓存问题。
 
@@ -38,7 +38,7 @@ CI/CD 的作用是把构建、测试、检查和部署变成可重复流程。�
 
 商业容器平台可作为对照，但不提供商业链接。Docker Hub 偏镜像分发和官方镜像生态；GitHub Container Registry 偏 GitHub 仓库旁的镜像托管；Amazon ECR 偏 AWS 镜像仓库；Google Artifact Registry 偏 Google Cloud 镜像和包管理；Azure Container Registry 偏 Azure 环境；Chainguard Images 偏安全加固基础镜像。
 
-## Kubernetes 和托管集群
+## 14.3 Kubernetes 和托管集群
 
 Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和复杂网络的系统。它也会带来集群、节点、Ingress、Helm、RBAC、存储、监控和升级成本。一人项目不要为了显得专业就上 Kubernetes；只有部署复杂度真的超过单机或托管 PaaS 时，再把它作为主路径。
 
@@ -62,7 +62,7 @@ Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和
 
 商业 Kubernetes 平台可作为对照，但不提供商业链接。EKS 偏 AWS 生态和托管控制面；GKE 偏成熟 Kubernetes 自动化和 Google Cloud 集成；AKS 偏 Azure 企业环境；Red Hat OpenShift 偏企业 Kubernetes 平台和开发者门户；Rancher Prime 偏多集群管理；DigitalOcean Kubernetes 偏简单托管集群和中小项目。
 
-## 自托管 PaaS 和单机部署
+## 14.4 自托管 PaaS 和单机部署
 
 很多一人公司其实不需要 Kubernetes。一个 VPS、Docker Compose、反向代理、自动部署和备份就能跑很久。自托管 PaaS 的价值是把 Git 部署、域名、TLS、数据库、日志和回滚包装起来。它省的是部署管理时间，不是服务器安全责任。
 
@@ -80,7 +80,7 @@ Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和
 
 商业托管运行时可作为对照，但不提供商业链接。Vercel 偏前端和 Next.js 部署；Netlify 偏静态站、Jamstack 和函数；Render 偏 Web 服务、worker 和数据库托管；Railway 偏快速原型和服务组合；Fly.io 偏全球部署和轻量服务；Heroku 偏传统 PaaS 体验；DigitalOcean App Platform 偏中小项目和简单云资源。
 
-## 基础设施即代码和配置管理
+## 14.5 基础设施即代码和配置管理
 
 基础设施如果只能在网页点出来，就很难回滚和复现。IaC 适合把云资源、数据库、网络、权限和部署配置写进仓库。它也会让错误更快放大，所以 plan、review 和环境隔离很重要。
 
@@ -98,7 +98,7 @@ Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和
 
 商业 IaC 和配置平台可作为对照，但不提供商业链接。Terraform Cloud 偏 Terraform 远程状态和协作；Spacelift 偏 IaC 工作流和策略；Env0 偏 Terraform/OpenTofu 管理；Pulumi Cloud 偏 Pulumi 组织和状态；Doppler 偏应用 secret 管理；1Password Secrets Automation 偏团队密钥和自动化注入。
 
-## 入口、反向代理和 TLS
+## 14.6 入口、反向代理和 TLS
 
 用户访问你的服务前，通常会经过 DNS、CDN、负载均衡、反向代理和 TLS。早期单机项目也要把域名、HTTPS、证书续期、HTTP 到 HTTPS 跳转、上传大小和超时配置清楚。不要把所有入口配置都放在一次手动 SSH 里。
 
@@ -116,7 +116,7 @@ Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和
 
 商业边缘入口和 WAF 平台可作为对照，但不提供商业链接。Cloudflare 偏 DNS、CDN、安全和 Workers；Fastly 偏可编程边缘和高性能缓存；Akamai 偏大型企业分发和安全；AWS Application Load Balancer 偏 AWS 服务入口；Google Cloud Load Balancing 偏 GCP 全球负载均衡；Azure Front Door 偏 Azure 全球入口和应用防护。
 
-## 备份、运行检查和成本
+## 14.7 备份、运行检查和成本
 
 部署完成后，真正的工作是维护。至少要知道应用是否活着、数据库是否备份、磁盘是否快满、证书是否会过期、账单是否异常。没有监控的部署，只是暂时没出事。
 
@@ -134,6 +134,6 @@ Kubernetes 适合服务多、需要滚动发布、自动恢复、统一调度和
 
 商业监控和成本平台可作为对照，但不提供商业链接。Datadog 偏统一监控、日志和 APM；New Relic 偏应用性能和可观测性；Grafana Cloud 偏托管指标、日志和仪表盘；Sentry 偏错误追踪；Better Stack 偏 uptime、日志和事故响应；AWS Cost Explorer 偏 AWS 账单分析；Google Cloud Billing 偏 GCP 成本管理；Azure Cost Management 偏 Azure 成本治理。
 
-## 选择顺序
+## 14.8 选择顺序
 
 早期一人项目优先选择简单可恢复的路径：GitHub Actions 或 GitLab CI 跑检查，Vercel/Render/Fly.io/Coolify/Dokploy 这类运行时部署应用，PostgreSQL 做主库，Uptime Kuma 或 Healthchecks 监控关键路径。服务变多后再考虑 Docker Compose、Kubernetes、GitOps 和 IaC。上 Kubernetes、Terraform 或复杂监控前，先问自己能不能在半夜恢复服务和数据库。

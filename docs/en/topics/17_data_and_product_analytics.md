@@ -1,4 +1,4 @@
-# Data and Product Analytics
+# 17. Data and Product Analytics
 
 Analytics should help a one-person company guess less, not instrument every button. You need to know where users come from, what they view, where they leave, which features they use, who pays, and which busy-looking work produces no result.
 

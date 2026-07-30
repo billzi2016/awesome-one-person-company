@@ -1,11 +1,11 @@
-# Authentication and Account Models
+# 04. Authentication and Account Models
 
 Identity determines how users enter a product and who can see, change, or act for whom. SaaS rework is often caused not by a difficult login page but by failing
 to define the relationship between personal accounts, teams, organizations, roles, invitations, billing ownership, and data isolation. A one-person company can
 save time with a hosted platform, but should draw its own account model first; switching vendors, serving enterprise customers, or adding teams will otherwise
 become expensive.
 
-## Define the Account Model First
+## 04.1 Define the Account Model First
 
 Authentication tools answer “who is this person?” They do not automatically answer “whom does this person represent, which resources can they operate, or whose
 account is charged?” At minimum, define how users, organizations, projects, roles, invitations, and subscriptions relate. Personal tools can start with
@@ -19,7 +19,7 @@ early but safer than migrating from personal accounts later.  - An enterprise-ac
 centralized user management. It usually requires SSO, directory sync, administrator controls, auditing, and layered permissions. A solo builder must account for
 support cost because identity failures immediately become customer issues.
 
-## Open Standards and Protocols
+## 04.2 Open Standards and Protocols
 
 These standards need not all be implemented, but they help assess whether an identity system is portable, integrable, and explainable. Writing a login flow is
 one thing; writing a compatible OAuth, OIDC, SAML, SCIM, and WebAuthn system is another. Standards reduce vendor lock-in and communication cost because
@@ -42,7 +42,7 @@ should not contain large permission sets or long-lived state. Consider signature
 [JOSE](https://www.rfc-editor.org/rfc/rfc7515): Standards for JSON Web Signature and related token signing and encryption mechanisms. Most projects should not
 implement JOSE manually, but should understand why a token is trusted.
 
-## Open-Source Identity Systems
+## 04.3 Open-Source Identity Systems
 
 Open-source identity systems suit projects that want control of user data, less vendor lock-in, or private deployment. They save implementation work but return
 deployment, security updates, backups, and incident handling to you. Choose based on long-term maintenance capacity, not only the feature list.
@@ -67,7 +67,7 @@ its open-source edition, hosted edition, and needed enterprise features.
 Hosted identity platforms may be compared by capability but are not linked: Clerk, Firebase Authentication, Auth0, WorkOS, Stytch, AWS Cognito, Microsoft Entra
 ID, and Okta.
 
-## Permissions, Roles, and Fine-Grained Authorization
+## 04.4 Permissions, Roles, and Fine-Grained Authorization
 
 Do not postpone permissions until users grow. At minimum distinguish roles such as owner, admin, member, and viewer, and separate organization-level from
 resource-level operations. Complex products must also model access obtained through an organization, project, or shared link. Hard-coding permissions is easy
@@ -85,7 +85,7 @@ rules with business models. Test permission rules so changes remain reviewable.
 
 Commercial authorization platforms may be compared by capability but are not linked: Permit.io, AuthZed, Aserto, and Styra.
 
-## Sessions, Security, and Account Recovery
+## 04.5 Sessions, Security, and Account Recovery
 
 Login is only the beginning. Session expiry, token leakage, password resets, MFA, administrator impersonation, account deletion, and offboarding cause real
 incidents. Protect high-risk accounts and operations first rather than implementing every login method immediately.
@@ -103,7 +103,7 @@ applications. Plan relationships among roles, claims, and external login.  - [Ha
 components. Plan recovery, old devices, browsers, and user education.  - [Pomerium](https://github.com/pomerium/pomerium): Identity-aware access proxy for
 internal applications and services, not a product account system.
 
-## Enterprise SSO, Directory Sync, and Account Lifecycle
+## 04.6 Enterprise SSO, Directory Sync, and Account Lifecycle
 
 Enterprise identity changes from “can log in” to “can an administrator control access?” Customers care about access, automatic deactivation, directory
 integration, and auditing. Estimate the cost before accepting enterprise customers.
@@ -119,7 +119,7 @@ revocation, account changes, and risk events. Early projects may not need full i
 
 Enterprise identity platforms may be compared by capability but are not linked: Okta, Microsoft Entra ID, Google Workspace, JumpCloud, and Rippling.
 
-## Selection Order for a One-Person Project
+## 04.7 Selection Order for a One-Person Project
 
 During validation, use a mature framework or hosted identity platform, while designing your own account, organization, and resource-ownership tables. For
 collaboration, introduce organization and membership relationships early. For enterprise customers, assess SSO, SCIM, audit logs, and permission-maintenance

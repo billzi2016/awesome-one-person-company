@@ -1,8 +1,8 @@
-# Backend as a Service
+# 05. Backend as a Service
 
 Backend as a Service provides common capabilities such as authentication, database APIs, files, realtime subscriptions, functions, and administration. It suits fast product validation by a one-person company, especially when frontend work is strong but building backend infrastructure from scratch is undesirable. The risk is migration cost: the earlier a project depends on a platform's permissions, functions, realtime, and storage model, the more expensive migration becomes. Ask whether data can be exported, permissions can be reviewed, production can be backed up, and someone can respond to failures.
 
-## When BaaS Fits
+## 05.1 When BaaS Fits
 
 BaaS suits validation, simple data models, and the stage where the main work is proving frontend experience and user flows. It shortens the path to login, CRUD, uploads, realtime updates, and administration. Do not hide all core business rules in platform configuration; keep permissions, billing, auditing, and compliance boundaries deliberate.
 
@@ -12,7 +12,7 @@ BaaS suits validation, simple data models, and the stage where the main work is 
 
 - Customer-facing SaaS can start with BaaS, but must plan tenants, organizations, billing ownership, and isolation early. BaaS saves infrastructure time, not multi-tenant design.
 
-## Open-Source BaaS Platforms
+## 05.2 Open-Source BaaS Platforms
 
 Open-source BaaS can run locally, expose its source, and preserve some migration flexibility. The tradeoff is that deployment, upgrades, backups, patches, and production incidents become your responsibility.
 
@@ -30,7 +30,7 @@ Open-source BaaS can run locally, expose its source, and preserve some migration
 
 Hosted BaaS platforms may be compared by capability but are not linked: Firebase, Supabase, Backendless, Convex, AWS Amplify, and 8base.
 
-## Database APIs and Headless CMS
+## 05.3 Database APIs and Headless CMS
 
 Some projects need only a database, content model, or operations backend exposed as an API rather than a complete BaaS. These tools suit content management, internal operations, customer portals, and lightweight business systems. Permissions, data models, and publishing workflows still need explicit design.
 
@@ -50,7 +50,7 @@ Some projects need only a database, content model, or operations backend exposed
 
 - [Directus MCP Server](https://docs.directus.io/guides/extensions/mcp.html): Lets agents access Directus data through a controlled interface. Restrict permissions so an agent receives no more data than the task requires.
 
-## Realtime, Functions, and Background Jobs
+## 05.4 Realtime, Functions, and Background Jobs
 
 BaaS platforms often provide subscriptions, serverless functions, webhooks, and scheduled jobs for chat, notifications, state updates, file processing, and integrations. Debugging becomes difficult when logic is scattered across platform functions, database triggers, and frontend code. Record event sources, retry behavior, and log locations.
 
@@ -68,7 +68,7 @@ BaaS platforms often provide subscriptions, serverless functions, webhooks, and 
 
 Realtime and function platforms may be compared by capability but are not linked: Firebase Realtime Database, Firestore, Supabase Realtime, Convex Functions, Cloudflare Workers, and Vercel Functions.
 
-## Files, Object Storage, and Media
+## 05.5 Files, Object Storage, and Media
 
 File uploads are often underestimated. Define where files live, who can access them, how temporary links are generated, how deletion and backup work, and how virus scanning and copyright risk are handled. Platform storage can save early time, but ownership and migration paths must remain clear.
 
@@ -82,6 +82,6 @@ File uploads are often underestimated. Define where files live, who can access t
 
 Object-storage and media platforms may be compared by capability but are not linked: Amazon S3, Cloudflare R2, Google Cloud Storage, Azure Blob Storage, UploadThing, Cloudinary, and Mux.
 
-## Selection Order
+## 05.6 Selection Order
 
 For a frontend product under validation, start with a hosted or lightweight open-source BaaS for login, data, and files. If the data model will be a core asset, prefer exportable data, inspectable permissions, and self-hosting or migration options. If you already have a backend, use Directus, Strapi, Hasura, or NocoDB only for a local content, admin, or API need rather than adding another BaaS wholesale. BaaS saves infrastructure time, not architecture judgment.

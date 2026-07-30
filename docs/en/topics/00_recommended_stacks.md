@@ -1,4 +1,4 @@
-# Recommended Stacks
+# 00. Recommended Stacks
 
 Recommended stacks appear in Chapter 0 so readers can see executable paths first and then enter the later specialized topics as needed. These are not the only answers, but starting points for choosing a stack as a one-person company: get the business running first, then decide which modules need to become heavier, more stable, or more controllable.
 

@@ -1,8 +1,8 @@
-# 自动化、Agent Skills 与后台任务
+# 13. 自动化、Agent Skills 与后台任务
 
 一人公司最容易被重复小事拖住：同步客户数据、处理 webhook、发邮件、生成报告、跑导入导出、整理内容、触发 AI 任务。自动化能省时间，但也会把流程藏到很多地方。能写进仓库的自动化尽量写进仓库；必须放到平台里的流程，也要有版本、日志、失败重试和权限边界。
 
-## Agent Skills 和工具化工作流
+## 13.1 Agent Skills 和工具化工作流
 
 Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它适合让代理按同一套规则写规格、审查内容、处理引用、生成报告或执行某类工程任务。技能不是魔法，里面的指令、脚本和资源仍然要可审查；否则只是把口头提示换成了更隐蔽的文件。
 
@@ -20,7 +20,7 @@ Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它
 
 商业或托管 Agent 平台可作为对照，但不提供商业链接。OpenAI Workspace Agents 偏团队内部 agent 和 API 触发；Claude Code skills 偏本地技能和编码流程；GitHub Copilot agents 偏 GitHub 工作流和代码任务；Zapier Agents 偏应用自动化和非代码流程；Relevance AI 偏业务 agent 编排和团队自动化。
 
-## 内部自动化和低代码流程
+## 13.2 内部自动化和低代码流程
 
 内部自动化适合把“每天都要手动做”的流程变成可重复任务，比如新客户开通、发票提醒、数据同步、报告生成和客服分流。低代码平台能让流程更快上线，但也更容易让关键逻辑散落在 UI 里。一人项目要把凭据、触发条件、失败处理和流程版本写清楚。
 
@@ -38,7 +38,7 @@ Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它
 
 商业自动化平台可作为对照，但不提供商业链接。Zapier 偏大量 SaaS 连接和非技术用户自动化；Make 偏可视化复杂流程；Pipedream 偏开发者脚本和事件触发；Workato 偏企业集成和治理；Tray.io 偏大型集成流程；IFTTT 偏个人级简单自动化。
 
-## 队列、worker 和后台任务
+## 13.3 队列、worker 和后台任务
 
 后台任务适合处理不应该堵住用户请求的工作：发邮件、调用外部 API、生成文件、处理图片、同步 CRM、跑 AI 任务。队列最重要的不是“能异步”，而是失败后怎么办、重复执行会不会出错、任务日志在哪里。每个任务都应该能安全重试，或者明确不能重试。
 
@@ -62,7 +62,7 @@ Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它
 
 商业任务队列和工作流平台可作为对照，但不提供商业链接。Trigger.dev 偏开发者后台任务和可观测性；Inngest 偏事件驱动函数和 serverless 工作流；QStash 偏 HTTP 消息队列和延迟任务；Zeplo 偏 API 请求队列和重试；Cloudflare Queues 偏边缘生态里的消息队列。
 
-## 长任务、工作流和可靠执行
+## 13.4 长任务、工作流和可靠执行
 
 有些流程不是单个 job，而是一串可能持续很久的步骤：支付后开通、发送邮件、等待外部回调、生成报告、人工审核、失败补偿。普通队列可以跑任务，但很难表达流程状态。工作流引擎适合把这些步骤、重试、等待和补偿写清楚。
 
@@ -84,7 +84,7 @@ Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它
 
 商业工作流和编排平台可作为对照，但不提供商业链接。Temporal Cloud 偏托管可靠工作流；Prefect Cloud 偏数据流调度和监控；Dagster+ 偏数据资产和数据平台；Astronomer 偏托管 Airflow；Kestra Enterprise 偏企业工作流治理；Cloudflare Workflows 偏边缘生态里的持久流程。
 
-## 定时任务和运行检查
+## 13.5 定时任务和运行检查
 
 定时任务看起来简单，实际很容易出事故：重复跑、漏跑、跨时区、夏令时、长任务重叠、失败无人知道。早期可以用 cron，但上线后至少要有锁、日志、失败告警和人工重跑方式。
 
@@ -100,6 +100,6 @@ Agent Skills 的价值，是把一套固定做法打包给 AI 代理使用。它
 
 商业调度和 cron 监控平台可作为对照，但不提供商业链接。Cronitor 偏 cron 监控和告警；Healthchecks.io hosted 偏托管心跳监控；GitHub Actions hosted runners 偏仓库自动化；Vercel Cron Jobs 偏前端项目定时触发；Cloudflare Cron Triggers 偏边缘定时任务。
 
-## 选择顺序
+## 13.6 选择顺序
 
 先把后台任务分成三类：短任务用队列，长流程用工作流，低频重复事项用调度器。Python 项目可以先从 RQ、Dramatiq 或 Celery 选一个；Node 项目可以先看 BullMQ；Rails 项目看 Solid Queue、Sidekiq 或 GoodJob；复杂长流程再考虑 Temporal、Hatchet 或 Trigger.dev。Agent Skills 和 MCP 适合把固定工作方法和工具调用封装起来，但权限边界必须写进仓库规则。

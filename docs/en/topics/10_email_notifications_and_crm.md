@@ -1,8 +1,8 @@
-# Email, Notifications, and CRM
+# 10. Email, Notifications, and CRM
 
 Email and customer management first solve basic operations: confirmation mail, failed-payment alerts, tracked customer questions, and follow-up for leads. Separate transactional email, product notifications, support inboxes, and customer records before attempting “omnichannel automation.”
 
-## Transactional Email and Deliverability
+## 10.1 Transactional Email and Deliverability
 
 Transactional messages include signup confirmation, password reset, billing, orders, invitations, exports, and security alerts. Deliverability, traceability, retries, clear templates, domain reputation, bounces, complaints, unsubscribe handling, DKIM, SPF, DMARC, and logs matter more than simply sending.
 
@@ -24,7 +24,7 @@ Transactional messages include signup confirmation, password reset, billing, ord
 
 Transactional email platforms may be compared by capability but are not linked: Postmark, Resend, SendGrid, Mailgun, Amazon SES, Brevo, and Loops.
 
-## Mailing Lists and Marketing Automation
+## 10.2 Mailing Lists and Marketing Automation
 
 Lists suit product updates, education, and retention reminders; automation triggers sequences from behavior. Start with a few high-quality messages rather than a complex drip campaign that becomes a source of unwanted mail.
 
@@ -44,7 +44,7 @@ Lists suit product updates, education, and retention reminders; automation trigg
 
 Marketing platforms may be compared by capability but are not linked: Mailchimp, Customer.io, ConvertKit, Klaviyo, HubSpot Marketing, and ActiveCampaign.
 
-## Product Notifications and Multiple Channels
+## 10.3 Product Notifications and Multiple Channels
 
 Use email, in-product notifications, browser push, SMS, chat, or webhooks according to urgency. Billing failures, security alerts, completed exports, and human replies may need notifications; ordinary updates may not.
 
@@ -62,7 +62,7 @@ Use email, in-product notifications, browser push, SMS, chat, or webhooks accord
 
 Notification platforms may be compared by capability but are not linked: Twilio, Slack, Discord, Pusher, OneSignal, Firebase Cloud Messaging, and Knock.
 
-## Support Inboxes and Customer Support
+## 10.4 Support Inboxes and Customer Support
 
 Support questions scattered across email, social messages, chat, and forms are easy to miss. A support inbox centralizes conversations, status, ownership, labels, and history. Early teams need clarity more than an elaborate process.
 
@@ -78,7 +78,7 @@ Support questions scattered across email, social messages, chat, and forms are e
 
 Support platforms may be compared by capability but are not linked: Intercom, Zendesk, Freshdesk, Help Scout, Crisp, and Tawk.to.
 
-## CRM and Customer Lifecycle
+## 10.5 CRM and Customer Lifecycle
 
 Any business with leads, trials, customers, and churned customers needs records of identity, stage, and next action. A CRM should prevent missed follow-up rather than collect fields for their own sake.
 
@@ -94,6 +94,6 @@ Any business with leads, trials, customers, and churned customers needs records 
 
 Commercial CRMs may be compared by capability but are not linked: HubSpot, Salesforce, Pipedrive, Zoho CRM, Attio, and Close.
 
-## Selection Order
+## 10.6 Selection Order
 
 Stabilize transactional email before newsletters and automation. When support volume is small, a clear mailbox, form, and record can work; add Chatwoot, FreeScout, or Zammad as volume grows. Start CRM with lead, customer, status, and next-action records before adopting EspoCRM, SuiteCRM, or Twenty. Do not connect every channel before someone can maintain it.

@@ -1,8 +1,8 @@
-# APIs, Protocols, and Integrations
+# 12. APIs, Protocols, and Integrations
 
 APIs connect a one-person company's product to the outside world. Public and internal APIs, webhooks, OAuth, third-party integrations, automation platforms, and agent tool calls all ask who may call what, how failures recover, and who is affected by field changes. Once customers or automation depend on an API, it cannot be changed like a private function.
 
-## API Specifications and Data Contracts
+## 12.1 API Specifications and Data Contracts
 
 Write contracts before implementation to reduce misunderstandings among frontends, SDKs, documentation, and AI agents. Include requests, responses, errors, versions, and authentication so they can be reviewed.
 
@@ -24,7 +24,7 @@ Write contracts before implementation to reduce misunderstandings among frontend
 
 API documentation and collaboration platforms may be compared by capability but are not linked: Stoplight, ReadMe, Postman, SwaggerHub, and Mintlify.
 
-## Webhooks and Event Integrations
+## 12.2 Webhooks and Event Integrations
 
 Webhooks are common and error-prone. Senders need signatures, retries, and event records; receivers need signature validation, idempotency, original-event storage, and replay. A POST endpoint alone is not a complete integration.
 
@@ -42,7 +42,7 @@ Webhooks are common and error-prone. Senders need signatures, retries, and event
 
 Webhook and event platforms may be compared by capability but are not linked: Svix, Hookdeck, ngrok, and Pipedream.
 
-## Authentication, Authorization, and API Security
+## 12.3 Authentication, Authorization, and API Security
 
 Public APIs need tokens, scopes, rate limits, revocation, auditing, and tenant isolation; internal APIs need service identity and least privilege. Agent access makes explicit boundaries even more important.
 
@@ -60,7 +60,7 @@ Public APIs need tokens, scopes, rate limits, revocation, auditing, and tenant i
 
 API security and access platforms may be compared by capability but are not linked: Okta, Auth0, WorkOS, Aserto, and Permit.io.
 
-## API Gateways and Management
+## 12.4 API Gateways and Management
 
 Gateways provide a unified point for authentication, rate limits, logs, routing, and developer access when services multiply or APIs become public. They cannot repair a poor interface design.
 
@@ -82,7 +82,7 @@ Gateways provide a unified point for authentication, rate limits, logs, routing,
 
 API management platforms may be compared by capability but are not linked: Apigee, MuleSoft, Kong Konnect, Tyk Cloud, Gravitee Cloud, Azure API Management, and AWS API Gateway.
 
-## Integrations, Automation, and Workflows
+## 12.5 Integrations, Automation, and Workflows
 
 Automation can connect payments, CRM, email, forms, databases, GitHub, and administration without glue code, but it can also scatter business logic across external systems. Keep repository-owned logic in the repository; version and log any platform-owned process.
 
@@ -100,6 +100,6 @@ Automation can connect payments, CRM, email, forms, databases, GitHub, and admin
 
 Automation platforms may be compared by capability but are not linked: Zapier, Make, Pipedream, Workato, Tray.io, and IFTTT.
 
-## Selection Order
+## 12.6 Selection Order
 
 Define internal APIs before exposing public ones. A public API needs OpenAPI, authentication, rate limits, errors, versioning, and webhook documentation. With few services, skip a gateway; add Kong, Tyk, Gravitee, or APISIX when unified governance is justified. Keep workflows in code where possible and add n8n, Windmill, Temporal, or similar tools only for repeated cross-system processes.

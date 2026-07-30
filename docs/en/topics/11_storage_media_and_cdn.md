@@ -1,8 +1,8 @@
-# Storage, Media, and CDN
+# 11. Storage, Media, and CDN
 
 File systems are easy to underestimate. After users upload avatars, contracts, invoices, videos, images, exports, and digital products, you own permissions, backups, deletion, caching, scanning, conversion, and download experience. Object storage and CDNs save infrastructure time but do not decide who may access a file or how long it should remain.
 
-## Object Storage and File Systems
+## 11.1 Object Storage and File Systems
 
 Object storage suits images, attachments, exports, backups, and uploads. It is not the database: the database stores metadata, permissions, and business relationships, while object storage holds file bytes. Store bucket, key, content type, size, owner, visibility, and deletion state in the data model.
 
@@ -18,7 +18,7 @@ Object storage suits images, attachments, exports, backups, and uploads. It is n
 
 Object-storage platforms may be compared by capability but are not linked: Amazon S3, Cloudflare R2, Google Cloud Storage, Azure Blob Storage, Backblaze B2, Wasabi, and DigitalOcean Spaces.
 
-## Uploads, Resumability, and Frontend Experience
+## 11.2 Uploads, Resumability, and Frontend Experience
 
 Large files, mobile networks, closed browsers, duplicates, permission checks, progress, and retries all affect uploads. Simple uploads work for small early files; videos, archives, assets, and customer documents need resumability and server validation.
 
@@ -36,7 +36,7 @@ Large files, mobile networks, closed browsers, duplicates, permission checks, pr
 
 Upload and file-processing platforms may be compared by capability but are not linked: UploadThing, Filestack, Uploadcare, and Transloadit.
 
-## Image Processing and Media Conversion
+## 11.3 Image Processing and Media Conversion
 
 Uploaded originals often need thumbnails, size limits, format conversion, compression, cropping, and EXIF handling. Do not send unvalidated external URLs to an image proxy; SSRF, resource abuse, and cache poisoning are possible.
 
@@ -54,7 +54,7 @@ Uploaded originals often need thumbnails, size limits, format conversion, compre
 
 Media platforms may be compared by capability but are not linked: Cloudinary, Mux, ImageKit, Bunny Stream, Cloudflare Images, and Amazon IVS.
 
-## CDN, Caching, and Delivery
+## 11.4 CDN, Caching, and Delivery
 
 CDNs bring files closer to users and reduce origin load, but can serve incorrect, expired, or unauthorized content. Public static files suit long caching; invoices, contracts, and private downloads need signed URLs, short-lived links, or application authorization.
 
@@ -70,7 +70,7 @@ CDNs bring files closer to users and reduce origin load, but can serve incorrect
 
 CDN and edge platforms may be compared by capability but are not linked: Cloudflare, Fastly, Akamai, Bunny CDN, Amazon CloudFront, Google Cloud CDN, and Azure Front Door.
 
-## Digital Delivery and Access Control
+## 11.5 Digital Delivery and Access Control
 
 When the product sells files, templates, courses, reports, code packages, or assets, download permission is core business logic. Model expiration, refunds, purchase-to-version mapping, forwarding risk, and download records. Never place paid digital goods at public URLs hidden only by the page.
 
@@ -84,6 +84,6 @@ When the product sells files, templates, courses, reports, code packages, or ass
 
 Digital-delivery platforms may be compared by capability but are not linked: Gumroad, Lemon Squeezy, Shopify Digital Products, SendOwl, and Podia.
 
-## Selection Order
+## 11.6 Selection Order
 
 Start with hosted object storage or self-hosted MinIO and store file metadata and permissions in the database. Add tus, tusd, or Uppy for large files; imgproxy, Sharp, or Thumbor for many images; and FFmpeg, MediaCMS, or a hosted media platform for video. Add a CDN after traffic and geography justify it, not before private-file authorization is designed.

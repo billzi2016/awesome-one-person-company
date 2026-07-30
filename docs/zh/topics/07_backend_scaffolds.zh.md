@@ -1,8 +1,8 @@
-# 后端脚手架
+# 07. 后端脚手架
 
 后端脚手架解决的是“别从用户、角色、菜单、权限、日志、代码生成和基础 CRUD 重新造轮子”。一人公司做后台、内部系统或 B2B SaaS 时，这类工具能省很多时间。它们也会把项目结构、权限模型、数据库访问和前端后台一起带进来；如果你看不懂生成的代码，后面 AI 再改，只会把复杂度堆得更高。
 
-## Java 和 Spring Boot 快速开发
+## 07.1 Java 和 Spring Boot 快速开发
 
 Java 生态的脚手架通常更重，但也更适合权限、审计、流程、后台管理和长期维护。它适合熟悉 Spring Boot、需要企业客户或内部系统的人。一个人项目采用这类框架时，要先确认 JDK、Spring Boot 版本、前端版本和许可证，别只因为“功能全”就把整个企业后台搬进来。
 
@@ -26,7 +26,7 @@ Java 生态的脚手架通常更重，但也更适合权限、审计、流程、
 
 商业 Java 低代码或企业平台可作为对照，但不提供商业链接。OutSystems 偏企业低代码应用交付；Mendix 偏业务应用建模和企业流程；Oracle APEX 偏 Oracle 数据库上的 Web 应用；Salesforce Platform 偏 CRM 生态里的业务对象、流程和应用扩展。
 
-## Django 和 Python 后台
+## 07.2 Django 和 Python 后台
 
 Python 方向的后端脚手架适合数据应用、内部工具、AI 产品后台和需要快速建管理端的项目。Django 的优势是 Admin、ORM、迁移和生态稳定；FastAPI 的优势是 API 清晰、类型体验好。选 Python 方案时，要看后台管理和 API 哪个更重要。
 
@@ -48,7 +48,7 @@ Python 方向的后端脚手架适合数据应用、内部工具、AI 产品后�
 
 商业 Python/Django SaaS starter 可作为对照，但不提供商业链接。SaaS Pegasus 偏 Django SaaS 的账户、订阅和项目骨架；DjangoBlaze 偏 Django、Tailwind 和快速 SaaS 起步。
 
-## Laravel、Rails、Phoenix 和 Node 后端
+## 07.3 Laravel、Rails、Phoenix 和 Node 后端
 
 这些框架适合从业务模型直接写产品，而不是先搭一堆平台。Laravel 和 Rails 的优势是约定多、效率高；Phoenix 适合实时和并发；NestJS 适合 TypeScript 后端结构化。一个人选择时，熟悉度比“哪个更火”重要。
 
@@ -72,7 +72,7 @@ Python 方向的后端脚手架适合数据应用、内部工具、AI 产品后�
 
 商业 Rails/Laravel starter 可作为对照，但不提供商业链接。Jumpstart Pro 偏 Rails SaaS 起步；Laravel Spark 偏 Laravel 订阅和账单；Wave 偏 Laravel SaaS 基础应用；Gravity 偏 Rails 产品脚手架。
 
-## 业务模块和代码生成
+## 07.4 业务模块和代码生成
 
 代码生成能省重复 CRUD，但生成器不是产品经理。字段、权限、流程、审计、导入导出和异常处理都要自己设计。一个人项目可以用生成器先把骨架跑起来，但要尽快把核心业务代码从模板代码里分离出来。
 
@@ -96,6 +96,6 @@ Python 方向的后端脚手架适合数据应用、内部工具、AI 产品后�
 
 商业低代码、内部工具和生成器可作为对照，但不提供商业链接。Retool 偏内部工具和数据后台；Appsmith Cloud 偏开源低代码的托管版本；ToolJet Cloud 偏内部应用和工作流；Budibase Cloud 偏表单、审批和内部系统；Jet Admin 偏数据库和 API 上的管理后台。
 
-## 选择顺序
+## 07.5 选择顺序
 
 如果你熟 Java、要做权限和后台，RuoYi、Jmix 或 JHipster 能省很多基础工作。如果你熟 Python、产品偏数据和后台，Django Admin、Django-vue3-admin、DRF 或 FastAPI 更自然。如果你要快速做传统 Web SaaS，Laravel 或 Rails 往往比拼一堆小库更稳。不要为了“全”引入大型脚手架；能看懂、能删、能改、能长期维护，才是一人公司最重要的后端选择标准。

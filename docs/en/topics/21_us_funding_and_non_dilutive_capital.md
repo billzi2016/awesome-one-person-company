@@ -1,4 +1,4 @@
-# U.S. Funding and Non-Dilutive Capital
+# 21. U.S. Funding and Non-Dilutive Capital
 
 This page covers only U.S. funding and non-dilutive capital. It helps a one-person company decide whether to spend time on SBIR/STTR, grants, prizes, challenges, procurement-adjacent opportunities, or local support. Funding is not free money or a shortcut around market validation; applications consume substantial time and bring eligibility, reporting, budgeting, compliance, and delivery obligations.
 

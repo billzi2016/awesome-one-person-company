@@ -1,8 +1,8 @@
-# Databases and ORMs
+# 08. Databases and ORMs
 
 The database is often the hardest part of a SaaS to migrate. Frontends, frameworks, and deployment can change, but poorly structured core data is painful to repair. A one-person company should choose based on a clear data model, restorable backups, reviewable migrations, and SQL it can understand rather than performance rankings alone.
 
-## Primary Databases
+## 08.1 Primary Databases
 
 One relational database is enough for most early one-person SaaS products. It can represent users, organizations, subscriptions, orders, permissions, and business objects while supporting transactions and reports. Do not introduce several databases for a hypothetical future scale; complexity arrives before scale does.
 
@@ -22,7 +22,7 @@ One relational database is enough for most early one-person SaaS products. It ca
 
 Hosted databases may be compared by capability but are not linked: Neon, Supabase Postgres, PlanetScale, Turso, MongoDB Atlas, Amazon RDS, Google Cloud SQL, and Azure Database.
 
-## Cache, Queue, and Search Storage
+## 08.2 Cache, Queue, and Search Storage
 
 Caches and search improve experience but add consistency problems. First optimize primary-database queries, indexes, and page caching; add Redis, a search engine, or an analytical store only for a clear need. Every additional storage system needs backups, monitoring, and recovery.
 
@@ -38,7 +38,7 @@ Caches and search improve experience but add consistency problems. First optimiz
 
 - [OpenSearch](https://opensearch.org/): An open-source search and analytics suite for logs, metrics, and full-text retrieval. Plan clusters, indexes, storage, and upgrades carefully.
 
-## TypeScript and JavaScript ORMs
+## 08.3 TypeScript and JavaScript ORMs
 
 TypeScript projects commonly struggle when types diverge from real SQL or ORM abstractions make performance hard to investigate. Choose tools whose queries and migrations you can read. Clear schemas, migrations, and query boundaries make AI-generated database code safer.
 
@@ -56,7 +56,7 @@ TypeScript projects commonly struggle when types diverge from real SQL or ORM ab
 
 - [Kysely](https://kysely.dev/): A type-safe TypeScript SQL query builder with SQL-like syntax. It balances types and SQL control but is not a batteries-included ORM; migrations and models need separate organization.
 
-## Python, Django, and General-Purpose ORMs
+## 08.4 Python, Django, and General-Purpose ORMs
 
 Common Python paths are Django ORM or a general data layer such as SQLAlchemy or SQLModel. Django ORM works naturally with Admin, migrations, and permissions; SQLAlchemy suits API services, data processing, and complex queries. Choose according to the backend framework and data complexity.
 
@@ -72,7 +72,7 @@ Common Python paths are Django ORM or a general data layer such as SQLAlchemy or
 
 - [Peewee](https://docs.peewee-orm.com/): A lightweight Python ORM for small applications, scripts, and simple web backends. Evaluate long-term maintenance for large projects or complex relationships.
 
-## Migrations, Backups, and Recovery
+## 08.5 Migrations, Backups, and Recovery
 
 Backups without a recovery exercise are often only reassurance. Before launch, know how to export and restore, where to restore, how long it takes, and how much data could be lost. Migrations must remain reviewable; production is not a place to experiment with automatic model synchronization.
 
@@ -90,6 +90,6 @@ Backups without a recovery exercise are often only reassurance. Before launch, k
 
 Hosted backup, migration, and database-monitoring services may be compared by capability but are not linked: Aiven, Crunchy Bridge, Neon, PlanetScale, Datadog Database Monitoring, and pganalyze.
 
-## Selection Order
+## 08.6 Selection Order
 
 Choose one primary database first; PostgreSQL is enough for many SaaS products. TypeScript projects can choose Prisma, Drizzle, Kysely, or TypeORM by team preference; Django projects should generally use Django ORM; FastAPI and scripts can consider SQLAlchemy or SQLModel. Add caches, search, analytics stores, and multiple databases only after the need is clear. Every database decision must also state backup, recovery, and migration strategy.

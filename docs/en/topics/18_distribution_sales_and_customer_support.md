@@ -1,4 +1,4 @@
-# Distribution, Sales, and Customer Support
+# 18. Distribution, Sales, and Customer Support
 
 A one-person company does not finish when the product is built. Without steady distribution, nobody sees it; without a sales path, interested people do not become customers; without support systems, even a small customer base can pull you into fragmented conversations. This page focuses on acquisition, sales, and customer support that one person can maintain over time.
 

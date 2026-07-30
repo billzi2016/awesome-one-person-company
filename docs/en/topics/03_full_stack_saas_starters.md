@@ -1,10 +1,10 @@
-# Full-Stack SaaS Starters
+# 03. Full-Stack SaaS Starters
 
 For a one-person company building SaaS, the most time-consuming work is often not the first business feature but accounts, permissions, payments, administration,
 deployment, logs, email, and upgrades. A full-stack starter puts this repeated infrastructure into a runnable repository so you can focus on product differentiation. Do
 not choose only by popularity. Consider whether you can maintain it, understand its permissions and data model, and afford the services it introduces.
 
-## Complete SaaS Starters
+## 03.1 Complete SaaS Starters
 
 These projects usually combine authentication, a database, subscriptions, teams, administration, or deployment. They suit starting a web SaaS from scratch and learning
 what a complete product skeleton contains. A starter is not your business: remove unnecessary modules, rewrite permission boundaries, and check payment, email, and
@@ -29,7 +29,7 @@ Commercial SaaS starters may be compared by capability but are not linked. Maker
 Pegasus on a Django SaaS foundation; DjangoBlaze on Django and Tailwind; Stacktura on multi-stack templates; Boilerplate Stack on an aggregation of product scaffolds;
 ShipFast on rapid launch for independent developers; SaaS UI Pro on React SaaS interfaces and components.
 
-## Administration and Rapid-Development Platforms
+## 03.2 Administration and Rapid-Development Platforms
 
 Many one-person companies begin with an internal admin, customer manager, order manager, or operations tool rather than a public SaaS. Admin scaffolds provide menus,
 users, roles, permissions, dictionaries, logs, and code generation. Their drawback is strong framework structure: migration becomes expensive when the business model and
@@ -51,7 +51,7 @@ Django's built-in administration capability. It suits internal data, models, and
 temporary admin pages early.  - [ActiveAdmin](https://activeadmin.info/): A Rails administration framework for quickly building internal pages, CRUD, and filters. Complex
 workflows and permission logic still require custom work.
 
-## Web Frameworks and Backend Foundations
+## 03.3 Web Frameworks and Backend Foundations
 
 When a starter is too heavy, choose a stable framework as your own foundation. The decision is about maintenance: familiarity, community material, simple deployment, and
 available authentication, queue, testing, and admin tools. A solo project should avoid combinations that are entirely unfamiliar.
@@ -76,7 +76,7 @@ framework for Svelte. It can keep frontend code concise and suits small teams or
 [Astro](https://astro.build/): A framework for content sites, documentation, marketing pages, and limited interaction. It works with React, Vue, and Svelte components,
 but complex admin applications usually need another framework or API.
 
-## Authentication, Tenancy, and Account Models
+## 03.4 Authentication, Tenancy, and Account Models
 
 Define the account model early: how do personal accounts, teams, organizations, projects, roles, invitations, and billing ownership relate? Commercial identity platforms
 save time but add cost, migration, and data-boundary concerns. Open-source or self-hosted choices increase control but require deployment and security maintenance.
@@ -95,7 +95,7 @@ Hosted identity platforms may be compared by capability but are not linked. Cler
 on mobile and rapid prototypes; Auth0 on general identity, social login, and enterprise SSO; Supabase Auth on authentication in the Postgres ecosystem; WorkOS on
 enterprise SSO, SCIM, and B2B integration; Stytch on passwordless, passkeys, and multiple login methods.
 
-## Databases, Storage, and Search
+## 03.5 Databases, Storage, and Search
 
 Early solo projects should not add infrastructure merely for hypothetical future needs. Choose a database you can back up, migrate, and query; add caches, queues, search,
 and object storage when the need is real. Every additional service adds monitoring, upgrades, and failure handling.
@@ -116,7 +116,7 @@ for a clear scale or query need.
 Hosted data platforms may be compared by capability but are not linked: Firebase, Supabase, Neon, PlanetScale, Turso, MongoDB Atlas, Algolia, Cloudflare R2, and Amazon
 S3.
 
-## Payments, Subscriptions, and Metering
+## 03.6 Payments, Subscriptions, and Metering
 
 Payments are not finished when a button works. SaaS also needs subscription state, trials, cancellations, refunds, invoices, taxes, webhooks, billing ownership, and
 permission changes. Commercial payment platforms are named for comparison but not linked; linked resources prioritize open-source metering, billing, and licensing
@@ -133,7 +133,7 @@ billing system.
 
 Commercial payment platforms may be compared by capability but are not linked: Stripe, Paddle, Lemon Squeezy, Chargebee, Recurly, PayPal, and Adyen.
 
-## Deployment, Self-Hosting, and Operations
+## 03.7 Deployment, Self-Hosting, and Operations
 
 Choose a deployment method you can recover. Know where configuration lives, how databases are backed up, how logs are viewed, how certificates renew, and how failures
 roll back. Hosted platforms save early time; self-hosting adds updates, monitoring, and security patches to the long-term cost.
@@ -154,7 +154,7 @@ server and reverse proxy for static assets, proxying, load balancing, and tradit
 Cloud platforms and hosted runtimes may be compared by capability but are not linked: Vercel, Netlify, Render, Railway, Fly.io, DigitalOcean, AWS, Google Cloud, Google
 Kubernetes Engine, Azure, and Cloudflare Workers.
 
-## Selection Order
+## 03.8 Selection Order
 
 Choose the main framework you can maintain, then add authentication, database, administration, payments, and deployment. When a stable starter covers about 70% of the
 foundation, start there; if it is too heavy, choose a framework and a few explicit tools. The worst approach is combining multiple templates, authentication systems, and

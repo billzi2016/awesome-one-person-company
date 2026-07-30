@@ -1,4 +1,4 @@
-# Design Principles and Design Patterns
+# 23. Design Principles and Design Patterns
 
 Design principles and design patterns are not about memorizing terminology. Their purpose is to keep a one-person company from turning a project into a tangled mess while moving quickly: requirements can be split, modules can be replaced, tests can be written, bugs can be located, and AI agents can modify code within clear boundaries.
 

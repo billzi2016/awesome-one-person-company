@@ -1,11 +1,11 @@
-# Automation, Agent Skills, and Background Jobs
+# 13. Automation, Agent Skills, and Background Jobs
 
 A one-person company is easily consumed by repeated small tasks: syncing customers, handling webhooks, sending email,
 generating reports, importing and exporting, organizing content, and triggering AI jobs. Automation saves time but can hide
 process logic in many places. Keep repository-owned automation in the repository; platform-owned flows need versions, logs,
 retries, and permission boundaries.
 
-## Agent Skills and Tool-Based Workflows
+## 13.1 Agent Skills and Tool-Based Workflows
 
 Agent Skills package a fixed method for an AI agent to use when writing specifications, reviewing content, handling citations,
 generating reports, or performing engineering tasks. Instructions, scripts, and resources must remain reviewable; a skill is
@@ -26,7 +26,7 @@ not a substitute for governance.
 Agent platforms may be compared by capability but are not linked: OpenAI Workspace Agents, Claude Code skills, GitHub Copilot
 agents, Zapier Agents, and Relevance AI.
 
-## Internal Automation and Low-Code Flows
+## 13.2 Internal Automation and Low-Code Flows
 
 Internal automation turns recurring work such as onboarding, invoice reminders, data sync, reports, and support routing into
 repeatable tasks. Record credentials, triggers, failures, and versions; avoid hiding critical logic in a visual editor.
@@ -45,7 +45,7 @@ repeatable tasks. Record credentials, triggers, failures, and versions; avoid hi
 
 Automation platforms may be compared by capability but are not linked: Zapier, Make, Pipedream, Workato, Tray.io, and IFTTT.
 
-## Queues, Workers, and Background Jobs
+## 13.3 Queues, Workers, and Background Jobs
 
 Background jobs handle email, external APIs, files, images, CRM sync, and AI work that should not block a user request. The
 key questions are how failures recover, whether retries are safe, and where task logs live. Every task should be safely
@@ -83,7 +83,7 @@ retryable or explicitly non-retryable.
 Workflow platforms may be compared by capability but are not linked: Temporal Cloud, Prefect Cloud, Dagster+, Astronomer,
 Kestra Enterprise, and Cloudflare Workflows.
 
-## Scheduled Jobs and Run Checks
+## 13.4 Scheduled Jobs and Run Checks
 
 Scheduled jobs fail through duplicates, missed runs, time zones, daylight saving time, overlapping long tasks, and silent
 errors. Start with cron when appropriate, but add locks, logs, alerts, and a manual rerun path.
@@ -101,7 +101,7 @@ errors. Start with cron when appropriate, but add locks, logs, alerts, and a man
 Scheduling platforms may be compared by capability but are not linked: Cronitor, Healthchecks.io hosted, GitHub Actions hosted
 runners, Vercel Cron Jobs, and Cloudflare Cron Triggers.
 
-## Selection Order
+## 13.5 Selection Order
 
 Classify jobs as short queue tasks, long workflows, or low-frequency schedules. Python projects can start with RQ, Dramatiq,
 or Celery; Node projects with BullMQ; Rails with Solid Queue, Sidekiq, or GoodJob. Consider Temporal, Hatchet, or Trigger.dev

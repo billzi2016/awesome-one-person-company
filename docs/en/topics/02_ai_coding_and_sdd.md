@@ -1,8 +1,8 @@
-# AI Coding and Spec-Driven Development
+# 02. AI Coding and Spec-Driven Development
 
 AI can increase coding speed, but it also amplifies vague requirements. In a one-person project, the most common failure is not that “the model cannot code”; it is that the requirements and boundaries were unclear and testing did not keep up. Many files are changed, but nobody knows which behavior is correct. This page collects tools that make AI coding more controllable: write specifications first, let an agent change the code, then keep the result in the repository with testing, security, and documentation tools.
 
-## Specifications, Interfaces, and Change Records
+## 02.1 Specifications, Interfaces, and Change Records
 
 Use this group before writing code. These tools do not decide product direction for you, but they turn requirements, interfaces, tasks, reasons for change, and acceptance conditions into files. This is especially valuable for a one-person company because you may be the product manager, developer, tester, and maintainer at the same time. Clear specifications prevent a small change from spreading into a set of untraceable changes when an agent edits the code.
 
@@ -34,7 +34,7 @@ Use this group before writing code. These tools do not decide product direction 
 
 - [Agent Skills with MCP](https://modelcontextprotocol.io/docs/develop/build-with-agent-skills): This guide explains how to provide Skills to MCP as capabilities loaded on demand. It suits combining a specific task's process, constraints, and tool calls. A skill should expand capability without blurring permissions.
 
-## Open-Source Coding Agents
+## 02.2 Open-Source Coding Agents
 
 Coding agents read code, edit files, and run commands; some can track tasks over time. First choose according to where you work: terminal, editor, local repository, or remote task environment. A one-person project does not need many agents installed at once. Start with one that reliably follows repository specifications, shows a clear diff, and lets you review every change.
 
@@ -62,7 +62,7 @@ Coding agents read code, edit files, and run commands; some can track tasks over
 
 Commercial tools can be compared by capability but are not linked. Kiro focuses on specification-driven product workflows; Cursor on in-editor AI coding; Claude Code on command-line agents and large code context; Codex on code-task execution, patches, and repository collaboration; GitHub Copilot on IDE completion, chat, and code suggestions; Gemini CLI on terminal model access and engineering assistance.
 
-## Code Quality and Testing
+## 02.3 Code Quality and Testing
 
 Code that runs is not necessarily code that preserved old behavior. For a solo maintainer, tests and static checks are a second pair of eyes: formatters reduce meaningless diffs, lint and type checks catch obvious errors, and unit and end-to-end tests confirm that functionality remains. Put the most common checks into local commands or a pre-commit flow before building a larger test matrix.
 
@@ -104,7 +104,7 @@ Code that runs is not necessarily code that preserved old behavior. For a solo m
 
 Commercial testing tools can be compared by capability but are not linked. Cypress focuses on frontend end-to-end and component testing; k6 focuses on scripted load tests, performance testing, and cloud result analysis.
 
-## Security and Supply-Chain Gates
+## 02.4 Security and Supply-Chain Gates
 
 AI makes it faster to add dependencies, copy configuration, and generate workflows, and therefore faster to bring security problems into a repository. A solo project should first address the easiest failure points: dependency vulnerabilities, accidentally committed secrets, container and workflow configuration, licenses, and software bills of materials. The following tools do not guarantee security, but expose many obvious risks earlier.
 
@@ -148,7 +148,7 @@ AI makes it faster to add dependencies, copy configuration, and generate workflo
 
 - [Checkov](https://www.checkov.io/): Checkov checks infrastructure-as-code for security and compliance problems. It suits Terraform, Kubernetes, and cloud-resource configuration repositories. Projects without infrastructure code do not need to add it urgently.
 
-## Commits, Documentation, and Delivery
+## 02.5 Commits, Documentation, and Delivery
 
 After an AI agent changes code, what remains is not the chat transcript but the Git history, documentation, interface descriptions, and release process. A solo project needs these even more because when you return weeks later, you are the next maintainer. These tools keep what changed, why it changed, how to use it, and how to release it in the repository.
 

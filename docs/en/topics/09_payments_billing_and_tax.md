@@ -1,8 +1,8 @@
-# Payments, Billing, and Tax
+# 09. Payments, Billing, and Tax
 
 Payments are more than adding a button. SaaS must handle plans, trials, subscription state, usage, invoices, refunds, retries, webhooks, taxes, and billing ownership. A successful payment is not a completed billing system: feature access, billable ownership, cancellation timing, and post-refund data handling must be explicit.
 
-## Separate Payments, Billing, and Tax
+## 09.1 Separate Payments, Billing, and Tax
 
 Payment platforms handle payment methods, risk, refunds, and some accounting actions. Billing systems handle plans, subscriptions, usage, invoices, and customer bills. Tax rules determine whether, where, and how much tax must be collected and reported. One commercial platform can provide all three, or they can be separated at the cost of integration and reconciliation.
 
@@ -14,7 +14,7 @@ Payment platforms handle payment methods, risk, refunds, and some accounting act
 
 - Tax design becomes important across states, countries, or digital products. Federal tax, state sales tax, VAT, and marketplace collection rules differ; specific filings require an accountant or tax professional.
 
-## Open-Source Billing and Metering
+## 09.2 Open-Source Billing and Metering
 
 Open-source billing tools provide control over billing data and complex pricing but do not remove payment or tax work. A one-person company should adopt them only if it is willing to maintain billing infrastructure.
 
@@ -36,7 +36,7 @@ Open-source billing tools provide control over billing data and complex pricing 
 
 Commercial payment and billing platforms may be compared by capability but are not linked: Stripe, Paddle, Lemon Squeezy, Chargebee, Recurly, PayPal, Adyen, and Braintree.
 
-## Webhooks, Idempotency, and Billing State
+## 09.3 Webhooks, Idempotency, and Billing State
 
 Payment and product systems synchronize through webhooks. Checkout pages must not be the only place that enables features; trusted server-side processing of verifiable events is required. Handle idempotency, retries, and event ordering so events are neither duplicated nor lost.
 
@@ -50,7 +50,7 @@ Payment and product systems synchronize through webhooks. Checkout pages must no
 
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html): Contracts for billing APIs, webhook payloads, and internal billing interfaces, reducing accidental changes to payment fields.
 
-## Invoices, Refunds, and Tax Sources
+## 09.4 Invoices, Refunds, and Tax Sources
 
 Invoices, refunds, and tax are not small later additions. B2B customers may need company details, tax IDs, procurement, and refund terms; cross-region sales involve different rules. The following sources are informational, not tax advice.
 
@@ -68,7 +68,7 @@ Invoices, refunds, and tax are not small later additions. B2B customers may need
 
 Tax platforms may be compared by capability but are not linked: Avalara, TaxJar, Stripe Tax, Paddle Merchant of Record, and Lemon Squeezy Merchant of Record.
 
-## Pricing Pages and Billing Experience
+## 09.5 Pricing Pages and Billing Experience
 
 Pricing should state plans, limits, renewal, cancellation, refunds, and overage charges. Billing pages should show the current plan, next charge, usage, invoices, and payment method.
 
@@ -80,6 +80,6 @@ Pricing should state plans, limits, renewal, cancellation, refunds, and overage 
 
 - Hybrid pricing combines a base plan with usage or feature packages, but has higher explanation and support cost.
 
-## Selection Order
+## 09.6 Selection Order
 
 An early SaaS can use a commercial payment platform for subscriptions and refunds, but its own subscription state, permissions, and billing ownership must remain in a reviewable model. For API or AI usage, design usage events and idempotency early before considering OpenMeter, Lago, or Kill Bill. Use public tax sources to identify questions, and rely on qualified professionals for filings and compliance.

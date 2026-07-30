@@ -1,4 +1,4 @@
-# Security, Privacy, and Open-Source Licenses
+# 15. Security, Privacy, and Open-Source Licenses
 
 Security, privacy, and licenses are not only for large companies. A one-person company needs clear boundaries because there may be no security, legal, or support team to absorb an incident. The first version need not be perfect, but you must know which secrets cannot enter a repository, which dependencies need review, which user data should not be collected, and which licenses affect delivery.
 

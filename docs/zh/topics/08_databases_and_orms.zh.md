@@ -1,8 +1,8 @@
-# 数据库与 ORM
+# 08. 数据库与 ORM
 
 数据库是 SaaS 最难迁移的部分。前端、框架和部署方式都可以换，核心数据一旦写乱，后面修复会很痛。一人公司选数据库时，不要只看性能榜单；先看数据模型是否清楚、备份能不能恢复、迁移能不能审查、ORM 生成的 SQL 能不能看懂。
 
-## 主数据库
+## 08.1 主数据库
 
 多数一人 SaaS 先用一个关系型数据库就够了。关系型数据库能表达用户、组织、订阅、订单、权限和业务对象之间的关系，也方便做事务和报表。早期不建议为了“以后可能很大”就同时引入多种数据库；复杂度会先到，规模未必会到。
 
@@ -22,7 +22,7 @@
 
 商业托管数据库可作为对照，但不提供商业链接。Neon 偏 serverless Postgres 和分支化工作流；Supabase Postgres 偏 Postgres 与认证、存储、实时能力组合；PlanetScale 偏 MySQL 兼容和分支化数据库开发；Turso 偏分布式 SQLite；MongoDB Atlas 偏托管文档数据库；Amazon RDS 偏 AWS 上的关系型数据库托管；Google Cloud SQL 偏 Google Cloud 上的关系型数据库；Azure Database 偏 Azure 企业环境里的托管数据库。
 
-## 缓存、队列和搜索相关存储
+## 08.2 缓存、队列和搜索相关存储
 
 缓存和搜索能提升体验，但也会增加数据一致性问题。早期项目先把主库查询、索引和页面缓存做好；只有在热点读、后台任务、实时状态或全文搜索需求明确后，再引入 Redis、搜索引擎或专门分析库。每多一个存储系统，就多一套备份、监控和故障恢复。
 
@@ -38,7 +38,7 @@
 
 - [OpenSearch](https://opensearch.org/)：OpenSearch 是开源搜索和分析套件，常用于日志、指标和全文检索。它适合希望使用开源搜索栈的人。它和 Elasticsearch 一样，需要认真处理集群、索引、存储和升级。
 
-## TypeScript 和 JavaScript ORM
+## 08.3 TypeScript 和 JavaScript ORM
 
 TypeScript 项目最容易在数据库层遇到两个问题：类型和真实 SQL 脱节，或者 ORM 抽象太多导致性能难查。一个人项目要选能让自己看懂查询和迁移的工具。AI 生成数据库代码时，schema、迁移和查询边界越清楚，越不容易写出危险 SQL。
 
@@ -56,7 +56,7 @@ TypeScript 项目最容易在数据库层遇到两个问题：类型和真实 SQ
 
 - [Kysely](https://kysely.dev/)：Kysely 是 TypeScript SQL query builder，强调类型安全和接近 SQL 的写法。它适合想在类型和 SQL 可控性之间取平衡的项目。它不是 batteries-included ORM，迁移和模型组织要自己配。
 
-## Python、Django 和通用 ORM
+## 08.4 Python、Django 和通用 ORM
 
 Python 项目常见路线有两种：Django 自带 ORM，或者 SQLAlchemy/SQLModel 这类更通用的数据访问层。Django ORM 适合和 Admin、迁移、权限一起使用；SQLAlchemy 更适合 API 服务、数据处理和复杂查询。选哪一个，主要看后端框架和数据复杂度。
 
@@ -72,7 +72,7 @@ Python 项目常见路线有两种：Django 自带 ORM，或者 SQLAlchemy/SQLMo
 
 - [Peewee](https://docs.peewee-orm.com/)：Peewee 是轻量 Python ORM，适合小型应用、脚本和简单 Web 后端。它比 SQLAlchemy 更简单。大型项目或复杂关系场景要先评估长期维护能力。
 
-## 迁移、备份和恢复
+## 08.5 迁移、备份和恢复
 
 数据库工具最容易被忽略的不是 ORM，而是备份和恢复。没有恢复演练的备份，很多时候只是心理安慰。上线前至少要知道怎么导出、怎么恢复、恢复到哪里、需要多久、会丢多少数据。迁移脚本也要能回看，不能把生产数据库当成模型自动同步的试验场。
 
@@ -90,6 +90,6 @@ Python 项目常见路线有两种：Django 自带 ORM，或者 SQLAlchemy/SQLMo
 
 商业托管备份、数据库迁移和监控服务可作为对照，但不提供商业链接。Aiven 偏多种开源数据基础设施托管；Crunchy Bridge 偏托管 PostgreSQL；Neon 偏 Postgres 分支和 serverless 运维；PlanetScale 偏 MySQL 兼容数据库发布流程；Datadog Database Monitoring 偏统一监控里的数据库性能观察；pganalyze 偏 PostgreSQL 查询、索引和性能分析。
 
-## 选择顺序
+## 08.6 选择顺序
 
 默认先选一个主数据库，很多 SaaS 直接从 PostgreSQL 开始就够了。TypeScript 项目再按团队习惯选 Prisma、Drizzle、Kysely 或 TypeORM；Django 项目优先用 Django ORM；FastAPI 和脚本项目可考虑 SQLAlchemy 或 SQLModel。缓存、搜索、分析库和多数据库架构都应该等需求明确后再加。任何数据库选择都必须同时写清备份、恢复和迁移策略，否则只是把风险推迟。

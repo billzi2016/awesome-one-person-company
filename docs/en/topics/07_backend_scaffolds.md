@@ -1,8 +1,8 @@
-# Backend Scaffolds
+# 07. Backend Scaffolds
 
 Backend scaffolds prevent rebuilding users, roles, menus, permissions, logs, code generation, and basic CRUD from scratch. They can save substantial time for administration, internal systems, and B2B SaaS. They also bring a project structure, permission model, database access, and sometimes a frontend admin together. If you cannot understand generated code, later AI edits will only pile on complexity.
 
-## Java and Spring Boot Rapid Development
+## 07.1 Java and Spring Boot Rapid Development
 
 Java scaffolds are often heavier, but suit permissions, auditing, workflows, administration, and long-term maintenance. They are for people familiar with Spring Boot and projects serving enterprise customers or internal systems. Check the JDK, Spring Boot version, frontend version, and license before adoption.
 
@@ -26,7 +26,7 @@ Java scaffolds are often heavier, but suit permissions, auditing, workflows, adm
 
 Commercial Java low-code and enterprise platforms may be compared by capability but are not linked: OutSystems, Mendix, Oracle APEX, and Salesforce Platform.
 
-## Django and Python Backends
+## 07.2 Django and Python Backends
 
 Python scaffolds suit data applications, internal tools, AI backends, and administration. Django provides Admin, ORM, migrations, and a stable ecosystem; FastAPI provides clear APIs and strong typing. Choose according to whether administration or APIs matter more.
 
@@ -48,7 +48,7 @@ Python scaffolds suit data applications, internal tools, AI backends, and admini
 
 Commercial Python/Django SaaS starters may be compared by capability but are not linked: SaaS Pegasus and DjangoBlaze.
 
-## Laravel, Rails, Phoenix, and Node Backends
+## 07.3 Laravel, Rails, Phoenix, and Node Backends
 
 These frameworks let you write the product from its business model rather than assemble a platform first. Laravel and Rails emphasize conventions and productivity; Phoenix realtime and concurrency; NestJS structured TypeScript backends. Familiarity matters more than popularity.
 
@@ -72,7 +72,7 @@ These frameworks let you write the product from its business model rather than a
 
 Commercial Rails and Laravel starters may be compared by capability but are not linked: Jumpstart Pro, Laravel Spark, Wave, and Gravity.
 
-## Business Modules and Code Generation
+## 07.4 Business Modules and Code Generation
 
 Generators save repetitive CRUD but are not product managers. Design fields, permissions, workflows, audits, imports, exports, and errors yourself. Use generation for the skeleton, then separate core business code from template code.
 
@@ -96,6 +96,6 @@ Generators save repetitive CRUD but are not product managers. Design fields, per
 
 Low-code, internal-tool, and generator platforms may be compared by capability but are not linked: Retool, Appsmith Cloud, ToolJet Cloud, Budibase Cloud, and Jet Admin.
 
-## Selection Order
+## 07.5 Selection Order
 
 For Java permissions and administration, RuoYi, Jmix, or JHipster can remove substantial groundwork. For Python data and admin products, Django Admin, Django-vue3-admin, DRF, or FastAPI are natural choices. For a traditional web SaaS, Laravel or Rails is often steadier than many small libraries. Do not choose a large scaffold merely for completeness: understandability, removability, editability, and long-term maintenance matter most.
