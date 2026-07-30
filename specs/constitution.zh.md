@@ -38,7 +38,7 @@ PRD 必须直接定义项目定位、读者、Topic、优先顺序、每个模�
 
 ## 2.1 竞争激烈下的收集质量
 
-项目处于竞争激烈（太卷）的环境时，信息收集的标准是准确性与读者价值，不是链接数量。每条收录信息都必须有可核实来源、与 <topic> 直接相关，并说明对 <target_audience> 的具体价值。不得收录垃圾内容、无关聚合、关键词堆砌、未披露的推广、广告或以引流为主要目的的材料；无法核实、无法说明适用性或主要价值是营销的内容必须排除。
+项目处于竞争激烈（太卷）的环境时，信息收集的标准是准确性与读者价值，不是链接数量。每条收录信息都必须有可核实来源、与一人公司建设和运营直接相关，并说明对独立创始人、个体经营者和一人公司构建者的具体价值。不得收录垃圾内容、无关聚合、关键词堆砌、未披露的推广、广告或以引流为主要目的的材料；无法核实、无法说明适用性或主要价值是营销的内容必须排除。
 
 ## 2.2 上下文与搜索完整性
 
@@ -122,22 +122,18 @@ Agent 可以在用户明确要求后创建或更新 PR，但绝对不得合并 P
 
 ## 8. 公开链接与英文描述
 
-项目公开文档站点的链接模板为：
+项目公开文档站点为：
 
 ```text
-https://billzi2016.github.io/<repository-name>/
+https://billzi2016.github.io/awesome-one-person-company/
 ```
 
-`<repository-name>` 是临时占位符。任何 AI 或维护者在创建远程仓库、配置站点或发布 README 前，必须将其替换为真实仓库名；不得把带有尖括号的占位链接作为正式链接发布。
-
-项目英文描述模板如下：
+项目英文描述如下：
 
 ```text
-A bilingual, specification-driven Awesome list for a focused, high-interest topic.
-Browse the published documentation at https://billzi2016.github.io/<repository-name>/.
+A bilingual, specification-driven Awesome list for one-person company builders, independent founders, and solo operators.
+Browse the published documentation at https://billzi2016.github.io/awesome-one-person-company/.
 ```
-
-发布前必须同时将第二句中的 `<repository-name>` 替换为真实仓库名，并确保链接与实际站点一致。
 
 ## 9. 宪法变更
 
