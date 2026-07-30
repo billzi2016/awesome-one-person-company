@@ -18,12 +18,12 @@ def line_count(path: Path) -> int:
 
 def chinese_path_for(english_path: Path, english_root: Path, chinese_root: Path) -> Path:
     relative_path = english_path.relative_to(english_root)
-    return chinese_root / relative_path.with_suffix(".zh.md")
+    return chinese_root / relative_path.with_suffix(".md")
 
 
 def english_path_for(chinese_path: Path, english_root: Path, chinese_root: Path) -> Path:
     relative_path = chinese_path.relative_to(chinese_root)
-    english_name = relative_path.name.removesuffix(".zh.md") + ".md"
+    english_name = relative_path.name.removesuffix(".md") + ".md"
     return english_root / relative_path.with_name(english_name)
 
 
@@ -75,7 +75,7 @@ def main() -> int:
         return 1
 
     english_files = sorted(english_root.rglob("*.md"))
-    chinese_files = sorted(chinese_root.rglob("*.zh.md"))
+    chinese_files = sorted(chinese_root.rglob("*.md"))
 
     for english_path in english_files:
         chinese_path = chinese_path_for(english_path, english_root, chinese_root)

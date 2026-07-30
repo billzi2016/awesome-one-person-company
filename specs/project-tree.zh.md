@@ -6,8 +6,8 @@ awesome-one-person-company/
 ├── AGENTS.md -> specs/constitution.zh.md
 ├── CONTRIBUTING.md
 ├── LICENSE
-├── README.md
 ├── README.zh.md
+├── README.md
 ├── mkdocs.yml
 ├── specs/
 │   ├── constitution.zh.md
@@ -24,12 +24,12 @@ awesome-one-person-company/
 │   │       ├── ...
 │   │       └── 23_design_patterns_and_principles.md
 │   ├── zh/
-│   │   ├── index.zh.md
+│   │   ├── index.md
 │   │   └── topics/
-│   │       ├── 00_recommended_stacks.zh.md
-│   │       ├── 01_market_and_audience.zh.md
+│   │       ├── 00_recommended_stacks.md
+│   │       ├── 01_market_and_audience.md
 │   │       ├── ...
-│   │       └── 23_design_patterns_and_principles.zh.md
+│   │       └── 23_design_patterns_and_principles.md
 │   └── assets/images/
 ├── skill/
 │   ├── en/
@@ -63,7 +63,7 @@ awesome-one-person-company/
 
 ## 模板遗留与结构约束
 
-- `README.zh.md`、`docs/zh/`、`docs/en/` 和双语检查工具按双语原稿与翻译流程保留。
+- `README.md`、`docs/zh/`、`docs/en/` 和双语检查工具按双语原稿与翻译流程保留。
 - 翻译任务之外不得随意改写 `docs/en/`；本项目英文内容已在用户明确要求后生成，并通过双语检查。
 - 任何新增文件必须归入其唯一职责目录，不得在多个位置保存同一权威内容。
 - README、MkDocs 导航、`docs/zh/topics/`、`docs/en/topics/` 和 `skill/` 的路径必须与此结构保持一致。
