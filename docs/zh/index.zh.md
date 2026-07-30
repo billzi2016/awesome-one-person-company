@@ -15,3 +15,7 @@
 ### [AI 编程与规格驱动开发](topics/02_ai_coding_and_sdd.zh.md)
 
 收集规格、接口契约、开源编码代理、测试、安全与交付工具。知名商业工具只作无链接的能力对照。
+
+### [全栈 SaaS 起步工具](topics/03_full_stack_saas_starters.zh.md)
+
+整理开源 SaaS starter、后台快速开发平台、Web 框架、认证、数据库、支付计量与部署工具。商业平台只列名称，不提供商业链接。
