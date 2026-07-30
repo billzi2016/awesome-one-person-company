@@ -1,0 +1,17 @@
+site_name: Awesome <topic>
+site_description: A bilingual, specification-driven Awesome list for <target_audience>.
+site_url: https://billzi2016.github.io/<repository-name>/
+docs_dir: docs
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+nav:
+  - English:
+      - Home: en/index.md
+      - Getting Started: en/guides/getting-started.md
+  - 中文:
+      - 首页: zh/index.zh.md
+      - 快速开始: zh/guides/getting-started.zh.md

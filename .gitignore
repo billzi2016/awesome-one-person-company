@@ -1,0 +1,9 @@
+# Keep generated MkDocs output out of version control.
+/site/
+
+# Keep Python bytecode and interpreter caches out of version control.
+__pycache__/
+*.py[cod]
+
+# Keep the latest local bilingual-check result out of version control.
+/tools/check_bilingual_files.log
