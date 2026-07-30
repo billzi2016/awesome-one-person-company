@@ -2,6 +2,8 @@ site_name: Awesome <topic>
 site_description: A bilingual, specification-driven Awesome list for <target_audience>.
 site_url: https://billzi2016.github.io/<repository-name>/
 docs_dir: docs
+markdown_extensions:
+  - footnotes
 theme:
   name: material
   language: en
@@ -15,3 +17,4 @@ nav:
   - 中文:
       - 首页: zh/index.zh.md
       - 快速开始: zh/guides/getting-started.zh.md
+      - 市场与读者基础: zh/topics/01_market_and_audience.zh.md
