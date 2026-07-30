@@ -136,6 +136,8 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [Docker Compose](https://docs.docker.com/compose/)：Docker Compose 适合把应用、数据库、缓存和本地依赖放在一个开发环境里。它能减少“我这里能跑”的问题，也方便以后搬到服务器。生产环境能不能继续用 Compose，要看项目规模和运维能力。
 
+- [Kubernetes](https://kubernetes.io/)：Kubernetes 是容器编排平台，适合服务数量多、需要滚动发布、自动恢复和统一调度的系统。它是很多云上托管 Kubernetes 服务的基础。对一人项目来说，Kubernetes 很强，也很重；只有当部署复杂度、扩展需求或客户环境要求真的需要它时，再把它放进主路径。
+
 - [Coolify](https://coolify.io/)：Coolify 是开源自托管平台，适合在自己的服务器上部署应用、数据库和服务。它适合想减少云平台绑定、又不想手写所有部署脚本的人。自托管不等于免费，服务器、安全和备份仍然归你负责。
 
 - [Dokploy](https://dokploy.com/)：Dokploy 是面向自托管部署的开源平台，可以管理应用、数据库和 Docker 服务。它适合想在 VPS 上较快部署多个小项目的人。使用前要确认备份、升级和故障恢复流程，而不是只看面板能不能点出来。
@@ -152,7 +154,7 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [Nginx](https://nginx.org/)：Nginx 是常见 Web 服务器和反向代理。它适合静态资源、反向代理、负载均衡和传统部署。它稳定，但配置细节多，复制配置前要看懂每一段的作用。
 
-商业托管平台可作为对照：Vercel、Netlify、Render、Railway、Fly.io、DigitalOcean、AWS、Google Cloud、Azure、Cloudflare Workers。本页只列出名称，不提供商业链接。
+商业云平台和托管运行时可作为对照：Vercel、Netlify、Render、Railway、Fly.io、DigitalOcean、AWS、Google Cloud、Google Kubernetes Engine、Azure、Cloudflare Workers。本页只列出名称，不提供商业链接。
 
 ## 选择顺序
 
