@@ -20,7 +20,7 @@
 
 - [Electrik](https://electrik.dev/)：Electrik 是 Laravel、Livewire、Tailwind CSS 和 Alpine.js 组合的开源 SaaS starter。它适合喜欢 Laravel 单体体验、希望少维护前后端分离复杂度的人。它能省掉大量通用页面和账户逻辑，但业务数据模型仍然要自己设计。
 
-商业 SaaS starter 可作为对照：MakerKit、SaaS Pegasus、DjangoBlaze、Stacktura、Boilerplate Stack、ShipFast、SaaS UI Pro。本页只列出名称，不提供商业链接。
+商业 SaaS starter 可作为对照，但不提供商业链接。MakerKit 偏 Next.js、认证、订阅和团队功能的完整 SaaS 骨架；SaaS Pegasus 偏 Django SaaS 起点；DjangoBlaze 偏 Django 和 Tailwind 组合；Stacktura 偏多技术栈模板选择；Boilerplate Stack 偏快速产品脚手架聚合；ShipFast 偏独立开发者快速上线；SaaS UI Pro 偏 React SaaS 界面和组件套件。
 
 ## 后台管理和快速开发平台
 
@@ -88,7 +88,7 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [OpenFGA](https://openfga.dev/)：OpenFGA 用来表达细粒度授权关系，适合组织、团队、项目、文档这类复杂共享权限。它适合协作型 SaaS 或多租户产品。它解决权限判断问题，不替你设计产品中的租户和账单模型。
 
-商业或托管平台可作为对照：Clerk、Firebase Authentication、Auth0、Supabase Auth、WorkOS、Stytch。本页只列出名称，不提供商业链接。
+商业或托管身份平台可作为对照，但不提供商业链接。Clerk 偏 React/Next.js 登录组件和用户管理；Firebase Authentication 偏移动端和快速原型；Auth0 偏通用身份、社交登录和企业 SSO；Supabase Auth 偏 Postgres 生态里的认证；WorkOS 偏企业 SSO、SCIM 和 B2B 集成；Stytch 偏密码less、passkey 和多种登录方式。
 
 ## 数据库、存储和搜索
 
@@ -112,7 +112,7 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [Elasticsearch](https://www.elastic.co/elasticsearch)：Elasticsearch 适合日志、全文搜索和复杂查询场景。它功能强，但运维成本也高。一个人项目只有在数据量、查询复杂度或日志分析需求明确时才值得引入。
 
-商业或托管平台可作为对照：Firebase、Supabase、Neon、PlanetScale、Turso、MongoDB Atlas、Algolia、Cloudflare R2、Amazon S3。本页只列出名称，不提供商业链接。
+商业或托管数据平台可作为对照，但不提供商业链接。Firebase 偏快速原型、实时数据和移动生态；Supabase 偏 Postgres、认证和实时能力；Neon 偏 serverless Postgres；PlanetScale 偏 MySQL 兼容和分支化数据库工作流；Turso 偏分布式 SQLite；MongoDB Atlas 偏托管文档数据库；Algolia 偏托管搜索；Cloudflare R2 偏对象存储和低出口成本；Amazon S3 偏成熟对象存储生态。
 
 ## 支付、订阅和计量
 
@@ -128,7 +128,7 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)：OpenAPI 在支付和计量里也有用，因为 webhook、计费用 API 和内部账单接口都需要契约。把接口写清楚，后续改套餐、改事件、改字段时不容易破坏调用方。它不能替代账单系统，只是接口边界。
 
-商业支付和收款平台可作为对照：Stripe、Paddle、Lemon Squeezy、Chargebee、Recurly、PayPal、Adyen。本页只列出名称，不提供商业链接。
+商业支付和收款平台可作为对照，但不提供商业链接。Stripe 偏开发者 API、订阅和支付生态；Paddle 偏 merchant of record 和软件销售税务处理；Lemon Squeezy 偏数字产品和简单软件销售；Chargebee 偏订阅计费运营；Recurly 偏复杂订阅生命周期；PayPal 偏用户熟悉度和钱包支付；Adyen 偏大型商户、多地区收单和企业支付。
 
 ## 部署、自托管和运维
 
@@ -154,7 +154,7 @@ SaaS 最早就要想清楚账号模型：个人账号、团队账号、组织、
 
 - [Nginx](https://nginx.org/)：Nginx 是常见 Web 服务器和反向代理。它适合静态资源、反向代理、负载均衡和传统部署。它稳定，但配置细节多，复制配置前要看懂每一段的作用。
 
-商业云平台和托管运行时可作为对照：Vercel、Netlify、Render、Railway、Fly.io、DigitalOcean、AWS、Google Cloud、Google Kubernetes Engine、Azure、Cloudflare Workers。本页只列出名称，不提供商业链接。
+商业云平台和托管运行时可作为对照，但不提供商业链接。Vercel 偏 Next.js 和前端部署；Netlify 偏静态站、Jamstack 和表单/函数生态；Render 偏 Web 服务、后台 worker 和数据库的一体托管；Railway 偏快速原型和服务编排；Fly.io 偏全球运行和轻量应用部署；DigitalOcean 偏 VPS、托管数据库和简单云资源；AWS 偏服务覆盖面和成熟企业生态；Google Cloud 偏数据、AI 和托管 Kubernetes；Google Kubernetes Engine 偏生产 Kubernetes 集群；Azure 偏企业客户和 Microsoft 生态；Cloudflare Workers 偏边缘函数和全球低延迟。
 
 ## 选择顺序
 

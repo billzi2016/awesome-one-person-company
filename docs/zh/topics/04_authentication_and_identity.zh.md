@@ -60,7 +60,7 @@
 
 - [Logto](https://github.com/logto-io/logto)：Logto 是开源身份基础设施，面向开发者产品和 SaaS 登录体验。它适合想用较现代的登录、组织和应用管理能力的项目。采用前要确认开源版本、托管版本和自己需要的企业功能边界。
 
-商业或托管身份平台可作为对照：Clerk、Firebase Authentication、Auth0、WorkOS、Stytch、AWS Cognito、Microsoft Entra ID、Okta。本页只列出名称，不提供商业链接。
+商业或托管身份平台可作为对照，但不提供商业链接。Clerk 偏前端组件、用户资料和组织管理；Firebase Authentication 偏移动端和快速原型；Auth0 偏通用身份、社交登录和企业 SSO；WorkOS 偏 B2B SaaS 的 SSO、SCIM 和企业集成；Stytch 偏密码less、passkey 和多种登录方式；AWS Cognito 偏 AWS 生态内的用户池和身份池；Microsoft Entra ID 偏企业目录和 Microsoft 生态；Okta 偏企业身份、SSO 和访问治理。
 
 ## 权限、角色和细粒度授权
 
@@ -80,7 +80,7 @@
 
 - [Oso](https://github.com/osohq/oso)：Oso 是面向应用权限的授权库，适合把授权规则和业务模型结合起来。它适合需要比简单角色更灵活、但还不想部署独立授权服务的项目。使用时要把权限规则测试写上，否则规则变化很难审查。
 
-商业授权平台可作为对照：Permit.io、AuthZed、Aserto、Styra。本页只列出名称，不提供商业链接。
+商业授权平台可作为对照，但不提供商业链接。Permit.io 偏应用权限、策略和开发者集成；AuthZed 偏 Zanzibar 风格关系授权；Aserto 偏云原生授权和目录关系；Styra 偏 OPA 策略管理和企业治理。
 
 ## 会话、安全和账号恢复
 
@@ -118,7 +118,7 @@
 
 - [Audit Event specification](https://openid.net/specs/openid-risc-profile-1_0.html)：身份相关事件可以用于通知会话撤销、账号状态变化或风险事件。它适合需要安全事件联动的系统。早期项目不一定要完整实现，但至少要有自己的审计日志和账号事件记录。
 
-商业企业身份和目录平台可作为对照：Okta、Microsoft Entra ID、Google Workspace、JumpCloud、Rippling。本页只列出名称，不提供商业链接。
+商业企业身份和目录平台可作为对照，但不提供商业链接。Okta 偏企业 SSO 和身份生命周期；Microsoft Entra ID 偏 Microsoft 365 和企业目录；Google Workspace 偏 Google 账号、组织和办公套件目录；JumpCloud 偏设备、目录和跨平台身份管理；Rippling 偏 HR、设备和员工生命周期联动。
 
 ## 一人项目的选择顺序
 
