@@ -10,58 +10,41 @@ theme:
   features:
     - navigation.sections
     - navigation.top
+extra:
+  alternate:
+    - name: English
+      link: /awesome-one-person-company/
+      lang: en
+    - name: 简体中文
+      link: /awesome-one-person-company/zh/
+      lang: zh
+not_in_nav: |
+  en/index.md
+  zh/**
 nav:
-  - English:
-      - Home: en/index.md
-      - Getting Started: en/guides/getting-started.md
-      - Recommended Stacks: en/topics/00_recommended_stacks.md
-      - Market and Audience Foundations: en/topics/01_market_and_audience.md
-      - AI Coding and Spec-Driven Development: en/topics/02_ai_coding_and_sdd.md
-      - Full-Stack SaaS Starters: en/topics/03_full_stack_saas_starters.md
-      - Authentication and Account Models: en/topics/04_authentication_and_identity.md
-      - Backend as a Service: en/topics/05_backend_as_a_service.md
-      - Frontend Scaffolds: en/topics/06_frontend_scaffolds.md
-      - Backend Scaffolds: en/topics/07_backend_scaffolds.md
-      - Databases and ORMs: en/topics/08_databases_and_orms.md
-      - Payments, Billing, and Tax: en/topics/09_payments_billing_and_tax.md
-      - Email, Notifications, and CRM: en/topics/10_email_notifications_and_crm.md
-      - Storage, Media, and CDN: en/topics/11_storage_media_and_cdn.md
-      - APIs, Protocols, and Integrations: en/topics/12_apis_protocols_and_integrations.md
-      - Automation, Agent Skills, and Background Jobs: en/topics/13_automation_agent_skills_and_background_jobs.md
-      - DevOps and Deployment: en/topics/14_devops_and_deployment.md
-      - Security, Privacy, and Open-Source Licenses: en/topics/15_security_privacy_and_open_source_licenses.md
-      - Observability, Feature Flags, and Reliability: en/topics/16_observability_feature_flags_and_reliability.md
-      - Data and Product Analytics: en/topics/17_data_and_product_analytics.md
-      - Distribution, Sales, and Customer Support: en/topics/18_distribution_sales_and_customer_support.md
-      - Finance, Legal, and Operations: en/topics/19_finance_legal_and_operations.md
-      - Reusable Domain Engines, Mobile, Localization, and Marketplace Building: en/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.md
-      - U.S. Funding and Non-Dilutive Capital: en/topics/21_us_funding_and_non_dilutive_capital.md
-      - Open-Source Licenses and License Comparison: en/topics/22_open_source_licenses.md
-      - Design Principles and Design Patterns: en/topics/23_design_patterns_and_principles.md
-  - 中文:
-      - 首页: zh/index.zh.md
-      - 快速开始: zh/guides/getting-started.zh.md
-      - 推荐组合: zh/topics/00_recommended_stacks.zh.md
-      - 需求验证与市场基础: zh/topics/01_market_and_audience.zh.md
-      - AI 编程与规格驱动开发: zh/topics/02_ai_coding_and_sdd.zh.md
-      - 全栈 SaaS 起步工具: zh/topics/03_full_stack_saas_starters.zh.md
-      - 身份认证与账户模型: zh/topics/04_authentication_and_identity.zh.md
-      - 后端即服务: zh/topics/05_backend_as_a_service.zh.md
-      - 前端脚手架: zh/topics/06_frontend_scaffolds.zh.md
-      - 后端脚手架: zh/topics/07_backend_scaffolds.zh.md
-      - 数据库与 ORM: zh/topics/08_databases_and_orms.zh.md
-      - 支付、计费与税务: zh/topics/09_payments_billing_and_tax.zh.md
-      - 邮件、通知与 CRM: zh/topics/10_email_notifications_and_crm.zh.md
-      - 存储、媒体与 CDN: zh/topics/11_storage_media_and_cdn.zh.md
-      - API、协议与集成: zh/topics/12_apis_protocols_and_integrations.zh.md
-      - 自动化、Agent Skills 与后台任务: zh/topics/13_automation_agent_skills_and_background_jobs.zh.md
-      - DevOps 与部署: zh/topics/14_devops_and_deployment.zh.md
-      - 安全、隐私与开源许可证: zh/topics/15_security_privacy_and_open_source_licenses.zh.md
-      - 可观测性、功能开关与可靠性: zh/topics/16_observability_feature_flags_and_reliability.zh.md
-      - 数据与产品分析: zh/topics/17_data_and_product_analytics.zh.md
-      - 分发、销售与客户支持: zh/topics/18_distribution_sales_and_customer_support.zh.md
-      - 财务、法律与运营: zh/topics/19_finance_legal_and_operations.zh.md
-      - 可复用领域引擎、移动端、本地化与 marketplace: zh/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.zh.md
-      - 美国 funding 与非稀释资金: zh/topics/21_us_funding_and_non_dilutive_capital.zh.md
-      - 开源协议与许可证对照: zh/topics/22_open_source_licenses.zh.md
-      - 设计原则与设计模式: zh/topics/23_design_patterns_and_principles.zh.md
+  - Home: index.md
+  - Getting Started: en/guides/getting-started.md
+  - Recommended Stacks: en/topics/00_recommended_stacks.md
+  - Market and Audience Foundations: en/topics/01_market_and_audience.md
+  - AI Coding and Spec-Driven Development: en/topics/02_ai_coding_and_sdd.md
+  - Full-Stack SaaS Starters: en/topics/03_full_stack_saas_starters.md
+  - Authentication and Account Models: en/topics/04_authentication_and_identity.md
+  - Backend as a Service: en/topics/05_backend_as_a_service.md
+  - Frontend Scaffolds: en/topics/06_frontend_scaffolds.md
+  - Backend Scaffolds: en/topics/07_backend_scaffolds.md
+  - Databases and ORMs: en/topics/08_databases_and_orms.md
+  - Payments, Billing, and Tax: en/topics/09_payments_billing_and_tax.md
+  - Email, Notifications, and CRM: en/topics/10_email_notifications_and_crm.md
+  - Storage, Media, and CDN: en/topics/11_storage_media_and_cdn.md
+  - APIs, Protocols, and Integrations: en/topics/12_apis_protocols_and_integrations.md
+  - Automation, Agent Skills, and Background Jobs: en/topics/13_automation_agent_skills_and_background_jobs.md
+  - DevOps and Deployment: en/topics/14_devops_and_deployment.md
+  - Security, Privacy, and Open-Source Licenses: en/topics/15_security_privacy_and_open_source_licenses.md
+  - Observability, Feature Flags, and Reliability: en/topics/16_observability_feature_flags_and_reliability.md
+  - Data and Product Analytics: en/topics/17_data_and_product_analytics.md
+  - Distribution, Sales, and Customer Support: en/topics/18_distribution_sales_and_customer_support.md
+  - Finance, Legal, and Operations: en/topics/19_finance_legal_and_operations.md
+  - Reusable Domain Engines, Mobile, Localization, and Marketplace Building: en/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.md
+  - U.S. Funding and Non-Dilutive Capital: en/topics/21_us_funding_and_non_dilutive_capital.md
+  - Open-Source Licenses and License Comparison: en/topics/22_open_source_licenses.md
+  - Design Principles and Design Patterns: en/topics/23_design_patterns_and_principles.md
