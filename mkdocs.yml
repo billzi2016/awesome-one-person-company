@@ -1,7 +1,7 @@
 site_name: Awesome One-Person Company
 site_description: A bilingual, specification-driven Awesome list for one-person company builders, independent founders, and solo operators.
 site_url: https://billzi2016.github.io/awesome-one-person-company/
-docs_dir: docs
+docs_dir: docs/en
 markdown_extensions:
   - footnotes
 theme:
@@ -18,33 +18,30 @@ extra:
     - name: 简体中文
       link: /awesome-one-person-company/zh/
       lang: zh
-not_in_nav: |
-  en/index.md
-  zh/**
 nav:
   - Home: index.md
-  - Getting Started: en/guides/getting-started.md
-  - Recommended Stacks: en/topics/00_recommended_stacks.md
-  - Market and Audience Foundations: en/topics/01_market_and_audience.md
-  - AI Coding and Spec-Driven Development: en/topics/02_ai_coding_and_sdd.md
-  - Full-Stack SaaS Starters: en/topics/03_full_stack_saas_starters.md
-  - Authentication and Account Models: en/topics/04_authentication_and_identity.md
-  - Backend as a Service: en/topics/05_backend_as_a_service.md
-  - Frontend Scaffolds: en/topics/06_frontend_scaffolds.md
-  - Backend Scaffolds: en/topics/07_backend_scaffolds.md
-  - Databases and ORMs: en/topics/08_databases_and_orms.md
-  - Payments, Billing, and Tax: en/topics/09_payments_billing_and_tax.md
-  - Email, Notifications, and CRM: en/topics/10_email_notifications_and_crm.md
-  - Storage, Media, and CDN: en/topics/11_storage_media_and_cdn.md
-  - APIs, Protocols, and Integrations: en/topics/12_apis_protocols_and_integrations.md
-  - Automation, Agent Skills, and Background Jobs: en/topics/13_automation_agent_skills_and_background_jobs.md
-  - DevOps and Deployment: en/topics/14_devops_and_deployment.md
-  - Security, Privacy, and Open-Source Licenses: en/topics/15_security_privacy_and_open_source_licenses.md
-  - Observability, Feature Flags, and Reliability: en/topics/16_observability_feature_flags_and_reliability.md
-  - Data and Product Analytics: en/topics/17_data_and_product_analytics.md
-  - Distribution, Sales, and Customer Support: en/topics/18_distribution_sales_and_customer_support.md
-  - Finance, Legal, and Operations: en/topics/19_finance_legal_and_operations.md
-  - Reusable Domain Engines, Mobile, Localization, and Marketplace Building: en/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.md
-  - U.S. Funding and Non-Dilutive Capital: en/topics/21_us_funding_and_non_dilutive_capital.md
-  - Open-Source Licenses and License Comparison: en/topics/22_open_source_licenses.md
-  - Design Principles and Design Patterns: en/topics/23_design_patterns_and_principles.md
+  - Getting Started: guides/getting-started.md
+  - Recommended Stacks: topics/00_recommended_stacks.md
+  - Market and Audience Foundations: topics/01_market_and_audience.md
+  - AI Coding and Spec-Driven Development: topics/02_ai_coding_and_sdd.md
+  - Full-Stack SaaS Starters: topics/03_full_stack_saas_starters.md
+  - Authentication and Account Models: topics/04_authentication_and_identity.md
+  - Backend as a Service: topics/05_backend_as_a_service.md
+  - Frontend Scaffolds: topics/06_frontend_scaffolds.md
+  - Backend Scaffolds: topics/07_backend_scaffolds.md
+  - Databases and ORMs: topics/08_databases_and_orms.md
+  - Payments, Billing, and Tax: topics/09_payments_billing_and_tax.md
+  - Email, Notifications, and CRM: topics/10_email_notifications_and_crm.md
+  - Storage, Media, and CDN: topics/11_storage_media_and_cdn.md
+  - APIs, Protocols, and Integrations: topics/12_apis_protocols_and_integrations.md
+  - Automation, Agent Skills, and Background Jobs: topics/13_automation_agent_skills_and_background_jobs.md
+  - DevOps and Deployment: topics/14_devops_and_deployment.md
+  - Security, Privacy, and Open-Source Licenses: topics/15_security_privacy_and_open_source_licenses.md
+  - Observability, Feature Flags, and Reliability: topics/16_observability_feature_flags_and_reliability.md
+  - Data and Product Analytics: topics/17_data_and_product_analytics.md
+  - Distribution, Sales, and Customer Support: topics/18_distribution_sales_and_customer_support.md
+  - Finance, Legal, and Operations: topics/19_finance_legal_and_operations.md
+  - Reusable Domain Engines, Mobile, Localization, and Marketplace Building: topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.md
+  - U.S. Funding and Non-Dilutive Capital: topics/21_us_funding_and_non_dilutive_capital.md
+  - Open-Source Licenses and License Comparison: topics/22_open_source_licenses.md
+  - Design Principles and Design Patterns: topics/23_design_patterns_and_principles.md

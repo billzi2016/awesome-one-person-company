@@ -23,30 +23,30 @@ description: 当用户提供一人公司、独立产品、SaaS、自动化服务
 
 根据任务选择最少必要页面：
 
-- 市场与读者：`docs/zh/topics/01_market_and_audience.zh.md`
-- AI 编程与 SDD：`docs/zh/topics/02_ai_coding_and_sdd.zh.md`
-- SaaS 和脚手架：`docs/zh/topics/03_full_stack_saas_starters.zh.md`
-- 身份认证：`docs/zh/topics/04_authentication_and_identity.zh.md`
-- BaaS：`docs/zh/topics/05_backend_as_a_service.zh.md`
-- 前端：`docs/zh/topics/06_frontend_scaffolds.zh.md`
-- 后端：`docs/zh/topics/07_backend_scaffolds.zh.md`
-- 数据库：`docs/zh/topics/08_databases_and_orms.zh.md`
-- 支付与税务：`docs/zh/topics/09_payments_billing_and_tax.zh.md`
-- 邮件与 CRM：`docs/zh/topics/10_email_notifications_and_crm.zh.md`
-- 存储与 CDN：`docs/zh/topics/11_storage_media_and_cdn.zh.md`
-- API 与集成：`docs/zh/topics/12_apis_protocols_and_integrations.zh.md`
-- 自动化和 Agent Skills：`docs/zh/topics/13_automation_agent_skills_and_background_jobs.zh.md`
-- 部署与运维：`docs/zh/topics/14_devops_and_deployment.zh.md`
-- 安全、隐私和许可证：`docs/zh/topics/15_security_privacy_and_open_source_licenses.zh.md`
-- 可观测性：`docs/zh/topics/16_observability_feature_flags_and_reliability.zh.md`
-- 数据分析：`docs/zh/topics/17_data_and_product_analytics.zh.md`
-- 分发、销售和客服：`docs/zh/topics/18_distribution_sales_and_customer_support.zh.md`
-- 财务、法律和运营：`docs/zh/topics/19_finance_legal_and_operations.zh.md`
-- 可复用领域引擎：`docs/zh/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.zh.md`
-- 美国 funding：`docs/zh/topics/21_us_funding_and_non_dilutive_capital.zh.md`
-- 推荐组合：`docs/zh/topics/00_recommended_stacks.zh.md`
-- 开源协议与许可证：`docs/zh/topics/22_open_source_licenses.zh.md`
-- 设计原则与设计模式：`docs/zh/topics/23_design_patterns_and_principles.zh.md`
+- 市场与读者：`docs/zh/topics/01_market_and_audience.md`
+- AI 编程与 SDD：`docs/zh/topics/02_ai_coding_and_sdd.md`
+- SaaS 和脚手架：`docs/zh/topics/03_full_stack_saas_starters.md`
+- 身份认证：`docs/zh/topics/04_authentication_and_identity.md`
+- BaaS：`docs/zh/topics/05_backend_as_a_service.md`
+- 前端：`docs/zh/topics/06_frontend_scaffolds.md`
+- 后端：`docs/zh/topics/07_backend_scaffolds.md`
+- 数据库：`docs/zh/topics/08_databases_and_orms.md`
+- 支付与税务：`docs/zh/topics/09_payments_billing_and_tax.md`
+- 邮件与 CRM：`docs/zh/topics/10_email_notifications_and_crm.md`
+- 存储与 CDN：`docs/zh/topics/11_storage_media_and_cdn.md`
+- API 与集成：`docs/zh/topics/12_apis_protocols_and_integrations.md`
+- 自动化和 Agent Skills：`docs/zh/topics/13_automation_agent_skills_and_background_jobs.md`
+- 部署与运维：`docs/zh/topics/14_devops_and_deployment.md`
+- 安全、隐私和许可证：`docs/zh/topics/15_security_privacy_and_open_source_licenses.md`
+- 可观测性：`docs/zh/topics/16_observability_feature_flags_and_reliability.md`
+- 数据分析：`docs/zh/topics/17_data_and_product_analytics.md`
+- 分发、销售和客服：`docs/zh/topics/18_distribution_sales_and_customer_support.md`
+- 财务、法律和运营：`docs/zh/topics/19_finance_legal_and_operations.md`
+- 可复用领域引擎：`docs/zh/topics/20_reusable_domain_engines_mobile_localization_and_marketplace_building.md`
+- 美国 funding：`docs/zh/topics/21_us_funding_and_non_dilutive_capital.md`
+- 推荐组合：`docs/zh/topics/00_recommended_stacks.md`
+- 开源协议与许可证：`docs/zh/topics/22_open_source_licenses.md`
+- 设计原则与设计模式：`docs/zh/topics/23_design_patterns_and_principles.md`
 
 ## 分析流程
 
